@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:15+09:00",
+ "updated": "2026-11-29T10:59+09:00",
  "charts": [
   {
    "id": "kr",
@@ -84,13 +84,15 @@
     },
     {
      "rank": 8,
-     "videoId": "rodFpxo7wkE",
-     "title": "With",
-     "artist": "RESCENE",
-     "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
-     "duration": 191,
+     "videoId": "apsZ4ukW_mg",
+     "title": "Yeah, You Were Right",
+     "artist": "DOKO",
+     "thumbnail": "https://i.ytimg.com/vi/apsZ4ukW_mg/mqdefault.jpg",
+     "duration": 153,
      "genres": [
-      "팝"
+      "팝",
+      "힙합",
+      "R&B·소울"
      ]
     },
     {
@@ -108,6 +110,17 @@
     },
     {
      "rank": 10,
+     "videoId": "rodFpxo7wkE",
+     "title": "With",
+     "artist": "RESCENE",
+     "thumbnail": "https://i.ytimg.com/vi/rodFpxo7wkE/mqdefault.jpg",
+     "duration": 191,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 11,
      "videoId": "5e5Q-_ZdEK4",
      "title": "Irony of Love",
      "artist": "Yiya",
@@ -118,7 +131,18 @@
      ]
     },
     {
-     "rank": 11,
+     "rank": 12,
+     "videoId": "Dp2xVG6YHf0",
+     "title": "있어도 그만 없어도 그만",
+     "artist": "MEOMURU",
+     "thumbnail": "https://i.ytimg.com/vi/Dp2xVG6YHf0/mqdefault.jpg",
+     "duration": 261,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 13,
      "videoId": "5JkTq9rOYI8",
      "title": "Angel Bite",
      "artist": "TOMORROW X TOGETHER",
@@ -127,29 +151,6 @@
      "genres": [
       "팝",
       "일렉트로닉"
-     ]
-    },
-    {
-     "rank": 12,
-     "videoId": "Z8ehh3ANZak",
-     "title": "BABY ANGEL",
-     "artist": "NAYEON",
-     "thumbnail": "https://i.ytimg.com/vi/Z8ehh3ANZak/mqdefault.jpg",
-     "duration": 135,
-     "genres": [
-      "팝",
-      "일렉트로닉"
-     ]
-    },
-    {
-     "rank": 13,
-     "videoId": "nrBsmCzbE0U",
-     "title": "Inside Out",
-     "artist": "RESCENE",
-     "thumbnail": "https://i.ytimg.com/vi/nrBsmCzbE0U/mqdefault.jpg",
-     "duration": 211,
-     "genres": [
-      "팝"
      ]
     },
     {
@@ -165,34 +166,38 @@
     },
     {
      "rank": 15,
-     "videoId": "FVNI7zBuk-4",
-     "title": "베스티(BESTie) - 연애의 조건(Love Options) | Suit Dance | 수트댄스 | Performance | 4K",
-     "artist": "1theK Originals - 원더케이 오리지널",
-     "thumbnail": "https://i.ytimg.com/vi/FVNI7zBuk-4/mqdefault.jpg",
-     "duration": 204,
+     "videoId": "Z8ehh3ANZak",
+     "title": "BABY ANGEL",
+     "artist": "NAYEON",
+     "thumbnail": "https://i.ytimg.com/vi/Z8ehh3ANZak/mqdefault.jpg",
+     "duration": 135,
      "genres": [
-      "팝"
+      "팝",
+      "일렉트로닉"
      ]
     },
     {
      "rank": 16,
-     "videoId": "W8sPP1khub8",
-     "title": "Always Love You",
-     "artist": "RYU MIN HEE",
-     "thumbnail": "https://i.ytimg.com/vi/W8sPP1khub8/mqdefault.jpg",
-     "duration": 202,
+     "videoId": "7cxlLN3iGpQ",
+     "title": "아님의 무게",
+     "artist": "HYUKOH",
+     "thumbnail": "https://i.ytimg.com/vi/7cxlLN3iGpQ/mqdefault.jpg",
+     "duration": 279,
      "genres": [
-      "팝"
+      "인디"
      ]
     },
     {
      "rank": 17,
-     "videoId": "fV4uM0b3vmE",
-     "title": "Darling",
-     "artist": "D.O.",
-     "thumbnail": "https://i.ytimg.com/vi/fV4uM0b3vmE/mqdefault.jpg",
-     "duration": 248,
-     "genres": []
+     "videoId": "c12fD7gMMHg",
+     "title": "IWALY (Remain in Love)",
+     "artist": "izna",
+     "thumbnail": "https://i.ytimg.com/vi/c12fD7gMMHg/mqdefault.jpg",
+     "duration": 182,
+     "genres": [
+      "팝",
+      "일렉트로닉"
+     ]
     },
     {
      "rank": 18,
@@ -207,17 +212,59 @@
     },
     {
      "rank": 19,
-     "videoId": "Dp2xVG6YHf0",
-     "title": "있어도 그만 없어도 그만",
-     "artist": "MEOMURU",
-     "thumbnail": "https://i.ytimg.com/vi/Dp2xVG6YHf0/mqdefault.jpg",
-     "duration": 261,
+     "videoId": "nrBsmCzbE0U",
+     "title": "Inside Out",
+     "artist": "RESCENE",
+     "thumbnail": "https://i.ytimg.com/vi/nrBsmCzbE0U/mqdefault.jpg",
+     "duration": 211,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 20,
+     "videoId": "W8sPP1khub8",
+     "title": "Always Love You",
+     "artist": "RYU MIN HEE",
+     "thumbnail": "https://i.ytimg.com/vi/W8sPP1khub8/mqdefault.jpg",
+     "duration": 202,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 21,
+     "videoId": "FVNI7zBuk-4",
+     "title": "베스티(BESTie) - 연애의 조건(Love Options) | Suit Dance | 수트댄스 | Performance | 4K",
+     "artist": "1theK Originals - 원더케이 오리지널",
+     "thumbnail": "https://i.ytimg.com/vi/FVNI7zBuk-4/mqdefault.jpg",
+     "duration": 204,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 22,
+     "videoId": "fV4uM0b3vmE",
+     "title": "Darling",
+     "artist": "D.O.",
+     "thumbnail": "https://i.ytimg.com/vi/fV4uM0b3vmE/mqdefault.jpg",
+     "duration": 248,
+     "genres": []
+    },
+    {
+     "rank": 23,
+     "videoId": "XL94EDMvGEI",
+     "title": "GOOD MOURNING (Feat. BE'O)",
+     "artist": "ASH ISLAND",
+     "thumbnail": "https://i.ytimg.com/vi/XL94EDMvGEI/mqdefault.jpg",
+     "duration": 160,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 24,
      "videoId": "5ghQDVzhbS4",
      "title": "Late Night",
      "artist": "DIVE",
@@ -228,7 +275,18 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 25,
+     "videoId": "9g9ZKNsECFQ",
+     "title": "■ 부산 갈매기 (문성재) | ROCK DANCE | Cover by 화란 (HWARAN) | 구독자 신청곡",
+     "artist": "​화란사운드® | 보컬화란",
+     "thumbnail": "https://i.ytimg.com/vi/9g9ZKNsECFQ/mqdefault.jpg",
+     "duration": 233,
+     "genres": [
+      "록"
+     ]
+    },
+    {
+     "rank": 26,
      "videoId": "hwtAaj4Ly3k",
      "title": "Just say it",
      "artist": "Makewin",
@@ -240,43 +298,16 @@
      ]
     },
     {
-     "rank": 22,
-     "videoId": "7cxlLN3iGpQ",
-     "title": "아님의 무게",
-     "artist": "HYUKOH",
-     "thumbnail": "https://i.ytimg.com/vi/7cxlLN3iGpQ/mqdefault.jpg",
-     "duration": 279,
-     "genres": [
-      "인디"
-     ]
+     "rank": 27,
+     "videoId": "B4w_nTTLNMY",
+     "title": "큰일이다",
+     "artist": "Tei",
+     "thumbnail": "https://i.ytimg.com/vi/B4w_nTTLNMY/mqdefault.jpg",
+     "duration": 242,
+     "genres": []
     },
     {
-     "rank": 23,
-     "videoId": "apsZ4ukW_mg",
-     "title": "Yeah, You Were Right",
-     "artist": "DOKO",
-     "thumbnail": "https://i.ytimg.com/vi/apsZ4ukW_mg/mqdefault.jpg",
-     "duration": 153,
-     "genres": [
-      "팝",
-      "힙합",
-      "R&B·소울"
-     ]
-    },
-    {
-     "rank": 24,
-     "videoId": "c12fD7gMMHg",
-     "title": "IWALY (Remain in Love)",
-     "artist": "izna",
-     "thumbnail": "https://i.ytimg.com/vi/c12fD7gMMHg/mqdefault.jpg",
-     "duration": 182,
-     "genres": [
-      "팝",
-      "일렉트로닉"
-     ]
-    },
-    {
-     "rank": 25,
+     "rank": 28,
      "videoId": "WucAJaLD0wM",
      "title": "Still, I Love You",
      "artist": "YOON JI HWAN",
@@ -287,7 +318,7 @@
      ]
     },
     {
-     "rank": 26,
+     "rank": 29,
      "videoId": "gjOJCOCuomQ",
      "title": "Before Sunrise",
      "artist": "WENDY",
@@ -298,42 +329,15 @@
      ]
     },
     {
-     "rank": 27,
-     "videoId": "sSZsC-fEmYE",
-     "title": "Goodbye to Us",
-     "artist": "Huh Gak",
-     "thumbnail": "https://i.ytimg.com/vi/sSZsC-fEmYE/mqdefault.jpg",
-     "duration": 257,
-     "genres": []
-    },
-    {
-     "rank": 28,
-     "videoId": "B4w_nTTLNMY",
-     "title": "큰일이다",
-     "artist": "Tei",
-     "thumbnail": "https://i.ytimg.com/vi/B4w_nTTLNMY/mqdefault.jpg",
-     "duration": 242,
-     "genres": []
-    },
-    {
-     "rank": 29,
-     "videoId": "bXGa92yC3t4",
-     "title": "I Wish I’d Never Been Happy",
-     "artist": "Cha ga eul",
-     "thumbnail": "https://i.ytimg.com/vi/bXGa92yC3t4/mqdefault.jpg",
-     "duration": 208,
+     "rank": 30,
+     "videoId": "21X2GdALul8",
+     "title": "The only manuscript",
+     "artist": "Younha",
+     "thumbnail": "https://i.ytimg.com/vi/21X2GdALul8/mqdefault.jpg",
+     "duration": 244,
      "genres": [
       "팝"
      ]
-    },
-    {
-     "rank": 30,
-     "videoId": "67-rsmD5uAI",
-     "title": "When the First Snow Falls (Acoustic Ver.)",
-     "artist": "Huh Gak",
-     "thumbnail": "https://i.ytimg.com/vi/67-rsmD5uAI/mqdefault.jpg",
-     "duration": 217,
-     "genres": []
     }
    ]
   },
@@ -344,17 +348,6 @@
    "items": [
     {
      "rank": 1,
-     "videoId": "vGdA6CILY2M",
-     "title": "Ivan Bessonov (Encore) – Frédéric Chopin: Fantaisie-Impromptu in C-sharp Minor, Op. 66",
-     "artist": "Ivan Bessonov",
-     "thumbnail": "https://i.ytimg.com/vi/vGdA6CILY2M/mqdefault.jpg",
-     "duration": 364,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 2,
      "videoId": "pLRwPvZB1Uk",
      "title": "He Started Playing Beethoven… Then Her Electric Guitar Changed EVERYTHING! | Moonlight Sonata 🎹🔥",
      "artist": "The Talent Stage",
@@ -365,18 +358,18 @@
      ]
     },
     {
-     "rank": 3,
-     "videoId": "oIHD7Yn5pMg",
-     "title": "Zade Dirani - Ya Ana (Mozart's Symphony 40)/ Ya Reit btirdi /Zouroni  يا أنا / يا ريت بترضي  زوروني",
-     "artist": "Zade Dirani",
-     "thumbnail": "https://i.ytimg.com/vi/oIHD7Yn5pMg/mqdefault.jpg",
-     "duration": 273,
+     "rank": 2,
+     "videoId": "vGdA6CILY2M",
+     "title": "Ivan Bessonov (Encore) – Frédéric Chopin: Fantaisie-Impromptu in C-sharp Minor, Op. 66",
+     "artist": "Ivan Bessonov",
+     "thumbnail": "https://i.ytimg.com/vi/vGdA6CILY2M/mqdefault.jpg",
+     "duration": 364,
      "genres": [
       "클래식"
      ]
     },
     {
-     "rank": 4,
+     "rank": 3,
      "videoId": "7mVc8CL2mws",
      "title": "Lang Lang - Beethoven: Piano Concerto No. 5 in E-Flat Major \"Emperor\": II. Adagio un poco moto",
      "artist": "LangLangVEVO",
@@ -387,18 +380,18 @@
      ]
     },
     {
-     "rank": 5,
-     "videoId": "prnaibuuWyE",
-     "title": "突然、サラリーマンが最高級ピアノで本気を出したら…あまりにも美しい超絶技巧に観客騒然！？【リスト『ため息』/赤坂グリーンクロス/ストリートピアノ /liszt/Un sospiro】",
-     "artist": "ヒビキpiano",
-     "thumbnail": "https://i.ytimg.com/vi/prnaibuuWyE/mqdefault.jpg",
-     "duration": 300,
+     "rank": 4,
+     "videoId": "oIHD7Yn5pMg",
+     "title": "Zade Dirani - Ya Ana (Mozart's Symphony 40)/ Ya Reit btirdi /Zouroni  يا أنا / يا ريت بترضي  زوروني",
+     "artist": "Zade Dirani",
+     "thumbnail": "https://i.ytimg.com/vi/oIHD7Yn5pMg/mqdefault.jpg",
+     "duration": 273,
      "genres": [
       "클래식"
      ]
     },
     {
-     "rank": 6,
+     "rank": 5,
      "videoId": "FAxEGo-dFeA",
      "title": "Víkingur Ólafsson - J.S. Bach: Erbarm dich mein, o Herre Gott, BWV 721 (Performed on Piano)",
      "artist": "Deutsche Grammophon - DG",
@@ -409,7 +402,7 @@
      ]
     },
     {
-     "rank": 7,
+     "rank": 6,
      "videoId": "CutolxH_h-M",
      "title": "Schubert–Liszt – Ständchen | Rachel Naomi Kudo, Piano",
      "artist": "Rachel Naomi Kudo",
@@ -420,12 +413,23 @@
      ]
     },
     {
-     "rank": 8,
+     "rank": 7,
      "videoId": "psi14OBuhMA",
      "title": "Así sonaría Bach si hubiera tenido un sintetizador: Wendy Carlos",
      "artist": "Central Sonora",
      "thumbnail": "https://i.ytimg.com/vi/psi14OBuhMA/mqdefault.jpg",
      "duration": 630,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 8,
+     "videoId": "gIUXlln6wz8",
+     "title": "バッハ：パルティータ第2番シンフォニア / Bach Partita No.2 Sinfonia",
+     "artist": "りっちゃんの音楽channel",
+     "thumbnail": "https://i.ytimg.com/vi/gIUXlln6wz8/mqdefault.jpg",
+     "duration": 296,
      "genres": [
       "클래식"
      ]
@@ -509,17 +513,6 @@
     },
     {
      "rank": 16,
-     "videoId": "X1_86OCCAzQ",
-     "title": "Claude Debussy : Valse romantique - Valérie Milot, harp/harpe",
-     "artist": "Valérie Milot",
-     "thumbnail": "https://i.ytimg.com/vi/X1_86OCCAzQ/mqdefault.jpg",
-     "duration": 272,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 17,
      "videoId": "8av5S-fLvqk",
      "title": "How I Turned the Nokia Ringtone into Bach",
      "artist": "Lucas Brar",
@@ -530,23 +523,34 @@
      ]
     },
     {
+     "rank": 17,
+     "videoId": "22Dxwwagpwo",
+     "title": "Vivaldi - The Four Seasons (Piano Collection)",
+     "artist": "Kassia",
+     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
+     "duration": 873,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 18,
-     "videoId": "ut1qZjilIzo",
-     "title": "F. Sor's \"Variations on a Theme by Mozart\" played by Keith Rodriguez on a 2010 Manuel Contreras II",
-     "artist": "Guitar Salon International",
-     "thumbnail": "https://i.ytimg.com/vi/ut1qZjilIzo/mqdefault.jpg",
-     "duration": 525,
+     "videoId": "IombzOqaHNQ",
+     "title": "Antonio Vivaldi violin concerto rv 204 in D major  Luca Ranzato, Interpreti Veneziani",
+     "artist": "DivA",
+     "thumbnail": "https://i.ytimg.com/vi/IombzOqaHNQ/mqdefault.jpg",
+     "duration": 437,
      "genres": [
       "클래식"
      ]
     },
     {
      "rank": 19,
-     "videoId": "IombzOqaHNQ",
-     "title": "Antonio Vivaldi violin concerto rv 204 in D major  Luca Ranzato, Interpreti Veneziani",
-     "artist": "DivA",
-     "thumbnail": "https://i.ytimg.com/vi/IombzOqaHNQ/mqdefault.jpg",
-     "duration": 437,
+     "videoId": "EKL4FLAxke8",
+     "title": "The marvelous beauty of Claudio Arrau's Beethoven Waldstein Sonata",
+     "artist": "tonebase Piano",
+     "thumbnail": "https://i.ytimg.com/vi/EKL4FLAxke8/mqdefault.jpg",
+     "duration": 924,
      "genres": [
       "클래식"
      ]
@@ -564,17 +568,6 @@
     },
     {
      "rank": 21,
-     "videoId": "vG-W5vENoAs",
-     "title": "🎻🎹 🌊 Beethoven’s Tempest｜貝多芬《暴風雨》｜Cello & Piano 大提琴與鋼琴｜World Premiere 全球首發｜Recomposed by Xi Tian",
-     "artist": "Dream Oasis Online",
-     "thumbnail": "https://i.ytimg.com/vi/vG-W5vENoAs/mqdefault.jpg",
-     "duration": 419,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 22,
      "videoId": "mVeQaWFc2Mc",
      "title": "Niccolò Paganini - La Campanella (The Little Bell)",
      "artist": "Symphony of the Saints",
@@ -585,18 +578,7 @@
      ]
     },
     {
-     "rank": 23,
-     "videoId": "EKL4FLAxke8",
-     "title": "The marvelous beauty of Claudio Arrau's Beethoven Waldstein Sonata",
-     "artist": "tonebase Piano",
-     "thumbnail": "https://i.ytimg.com/vi/EKL4FLAxke8/mqdefault.jpg",
-     "duration": 924,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 24,
+     "rank": 22,
      "videoId": "ZaBhNVHzDKw",
      "title": "Ivan Bessonov – Franz Liszt: Piano Concerto No. 1 in E-flat Major, S.124",
      "artist": "Ivan Bessonov",
@@ -607,18 +589,7 @@
      ]
     },
     {
-     "rank": 25,
-     "videoId": "22Dxwwagpwo",
-     "title": "Vivaldi - The Four Seasons (Piano Collection)",
-     "artist": "Kassia",
-     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
-     "duration": 873,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 26,
+     "rank": 23,
      "videoId": "ofM5-p4Kxqk",
      "title": "Bach - Lasset uns mit Jesu ziehen BWV 481 - Johannsen & Van Doeselaar | Netherlands Bach Society",
      "artist": "Netherlands Bach Society",
@@ -629,7 +600,7 @@
      ]
     },
     {
-     "rank": 27,
+     "rank": 24,
      "videoId": "zje2rIMj564",
      "title": "Ivan Bessonov (Young) L. van Beethoven - Piano Sonata N 8 in C minor Op 13 \"Pathétique\"  I. Movement",
      "artist": "Ivan Bessonov",
@@ -640,7 +611,18 @@
      ]
     },
     {
-     "rank": 28,
+     "rank": 25,
+     "videoId": "G_4UOiAz0xU",
+     "title": "RAVEL TRANSFORMED | Alborada del gracioso – Nareh Arghamanyan",
+     "artist": "Nareh Arghamanyan",
+     "thumbnail": "https://i.ytimg.com/vi/G_4UOiAz0xU/mqdefault.jpg",
+     "duration": 391,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 26,
      "videoId": "wAeAq9BUPGY",
      "title": "Schubert–Liszt – Ave Maria | Rachel Naomi Kudo, Piano",
      "artist": "Rachel Naomi Kudo",
@@ -651,7 +633,7 @@
      ]
     },
     {
-     "rank": 29,
+     "rank": 27,
      "videoId": "qGo09bnDpHg",
      "title": "A Thousand Blades of Snow | Liszt’s Last Transcendental Étude No.12  \"Chasse-neige\" (Snowstorm)",
      "artist": "Traum Piano",
@@ -662,7 +644,7 @@
      ]
     },
     {
-     "rank": 30,
+     "rank": 28,
      "videoId": "xDjH6lUlsTU",
      "title": "Beethoven: Piano Concerto No. 5 in E-Flat Major, Op. 73 \"Emperor\": II. Adagio un poco moto",
      "artist": "Lang Lang",
@@ -671,9 +653,31 @@
      "genres": [
       "클래식"
      ]
+    },
+    {
+     "rank": 29,
+     "videoId": "AFB7FFXNzII",
+     "title": "How Zukerman Makes Brahms Sound Bigger",
+     "artist": "tonebase Violin",
+     "thumbnail": "https://i.ytimg.com/vi/AFB7FFXNzII/mqdefault.jpg",
+     "duration": 443,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 30,
+     "videoId": "8AqEwu8oaLI",
+     "title": "Chopin’s Famous “Fantaisie-Impromptu” | Animated Score",
+     "artist": "Nightscore Studios",
+     "thumbnail": "https://i.ytimg.com/vi/8AqEwu8oaLI/mqdefault.jpg",
+     "duration": 333,
+     "genres": [
+      "클래식"
+     ]
     }
    ],
-   "refreshed": "2026-11-28"
+   "refreshed": "2026-11-29"
   },
   {
    "id": "oldies",
