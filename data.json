@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:58+09:00",
+ "updated": "2026-12-04T19:37+09:00",
  "charts": [
   {
    "id": "kr",
@@ -21,14 +21,13 @@
     },
     {
      "rank": 2,
-     "videoId": "z_yOtIX4Atw",
-     "title": "What I Want To Hear From You",
-     "artist": "PATEKO",
-     "thumbnail": "https://i.ytimg.com/vi/z_yOtIX4Atw/mqdefault.jpg",
-     "duration": 205,
+     "videoId": "12s3TIigzeI",
+     "title": "Love is Blind (Feat. Jung Kook of BTS)",
+     "artist": "CODE KUNST",
+     "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
+     "duration": 198,
      "genres": [
-      "팝",
-      "R&B·소울"
+      "팝"
      ]
     },
     {
@@ -55,22 +54,23 @@
     },
     {
      "rank": 5,
+     "videoId": "z_yOtIX4Atw",
+     "title": "What I Want To Hear From You",
+     "artist": "PATEKO",
+     "thumbnail": "https://i.ytimg.com/vi/z_yOtIX4Atw/mqdefault.jpg",
+     "duration": 205,
+     "genres": [
+      "팝",
+      "R&B·소울"
+     ]
+    },
+    {
+     "rank": 6,
      "videoId": "djeymlHkHEo",
      "title": "My Wish",
      "artist": "D.O.",
      "thumbnail": "https://i.ytimg.com/vi/djeymlHkHEo/mqdefault.jpg",
      "duration": 203,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 6,
-     "videoId": "CmcQx1_oR7M",
-     "title": "Only Lover",
-     "artist": "TAEYEON",
-     "thumbnail": "https://i.ytimg.com/vi/CmcQx1_oR7M/mqdefault.jpg",
-     "duration": 181,
      "genres": [
       "팝"
      ]
@@ -88,6 +88,17 @@
     },
     {
      "rank": 8,
+     "videoId": "CmcQx1_oR7M",
+     "title": "Only Lover",
+     "artist": "TAEYEON",
+     "thumbnail": "https://i.ytimg.com/vi/CmcQx1_oR7M/mqdefault.jpg",
+     "duration": 181,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 9,
      "videoId": "SGunf5z9czI",
      "title": "White Snow (2027)",
      "artist": "gitae",
@@ -95,18 +106,6 @@
      "duration": 248,
      "genres": [
       "팝"
-     ]
-    },
-    {
-     "rank": 9,
-     "videoId": "zQhJGoSvyAg",
-     "title": "Lowkey",
-     "artist": "PLAVE",
-     "thumbnail": "https://i.ytimg.com/vi/zQhJGoSvyAg/mqdefault.jpg",
-     "duration": 188,
-     "genres": [
-      "팝",
-      "일렉트로닉"
      ]
     },
     {
@@ -122,6 +121,18 @@
     },
     {
      "rank": 11,
+     "videoId": "zQhJGoSvyAg",
+     "title": "Lowkey",
+     "artist": "PLAVE",
+     "thumbnail": "https://i.ytimg.com/vi/zQhJGoSvyAg/mqdefault.jpg",
+     "duration": 188,
+     "genres": [
+      "팝",
+      "일렉트로닉"
+     ]
+    },
+    {
+     "rank": 12,
      "videoId": "PhosUTeQREA",
      "title": "Tell Me It′s Okay",
      "artist": "Hajin",
@@ -132,7 +143,18 @@
      ]
     },
     {
-     "rank": 12,
+     "rank": 13,
+     "videoId": "2zg2_mUQjEM",
+     "title": "When You Miss Me",
+     "artist": "PATEKO",
+     "thumbnail": "https://i.ytimg.com/vi/2zg2_mUQjEM/mqdefault.jpg",
+     "duration": 225,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 14,
      "videoId": "LOLXD85SThc",
      "title": "Do you know (2026 Version)",
      "artist": "SOMEDAY",
@@ -144,18 +166,19 @@
      ]
     },
     {
-     "rank": 13,
-     "videoId": "12s3TIigzeI",
-     "title": "Love is Blind (Feat. Jung Kook of BTS)",
+     "rank": 15,
+     "videoId": "jW2a1JbwRpo",
+     "title": "Sink! (Feat. WOODZ)",
      "artist": "CODE KUNST",
-     "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-     "duration": 198,
+     "thumbnail": "https://i.ytimg.com/vi/jW2a1JbwRpo/mqdefault.jpg",
+     "duration": 215,
      "genres": [
-      "팝"
+      "팝",
+      "인디"
      ]
     },
     {
-     "rank": 14,
+     "rank": 16,
      "videoId": "6POlUfjBIB4",
      "title": "Sakuranbo",
      "artist": "YENA",
@@ -166,18 +189,18 @@
      ]
     },
     {
-     "rank": 15,
-     "videoId": "XL94EDMvGEI",
-     "title": "GOOD MOURNING (Feat. BE'O)",
-     "artist": "ASH ISLAND",
-     "thumbnail": "https://i.ytimg.com/vi/XL94EDMvGEI/mqdefault.jpg",
-     "duration": 160,
+     "rank": 17,
+     "videoId": "RsbwaXJJssQ",
+     "title": "Kaylee (Feat. DIMO REX)",
+     "artist": "CODE KUNST",
+     "thumbnail": "https://i.ytimg.com/vi/RsbwaXJJssQ/mqdefault.jpg",
+     "duration": 168,
      "genres": [
       "팝"
      ]
     },
     {
-     "rank": 16,
+     "rank": 18,
      "videoId": "aXV0lWLBCu0",
      "title": "Even If I Wake Up Alone",
      "artist": "LEE CHANGSUB",
@@ -188,7 +211,18 @@
      ]
     },
     {
-     "rank": 17,
+     "rank": 19,
+     "videoId": "XL94EDMvGEI",
+     "title": "GOOD MOURNING (Feat. BE'O)",
+     "artist": "ASH ISLAND",
+     "thumbnail": "https://i.ytimg.com/vi/XL94EDMvGEI/mqdefault.jpg",
+     "duration": 160,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 20,
      "videoId": "eZ_slVaJ9lo",
      "title": "Please Be Happy",
      "artist": "Roy Kim",
@@ -197,7 +231,7 @@
      "genres": []
     },
     {
-     "rank": 18,
+     "rank": 21,
      "videoId": "1EoSuiE3cJE",
      "title": "Love Again (feat. ZENA of RESCENE)",
      "artist": "Hanhae",
@@ -208,7 +242,7 @@
      ]
     },
     {
-     "rank": 19,
+     "rank": 22,
      "videoId": "apsZ4ukW_mg",
      "title": "Yeah, You Were Right",
      "artist": "DOKO",
@@ -221,7 +255,7 @@
      ]
     },
     {
-     "rank": 20,
+     "rank": 23,
      "videoId": "c12fD7gMMHg",
      "title": "IWALY (Remain in Love)",
      "artist": "izna",
@@ -233,7 +267,18 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 24,
+     "videoId": "43q6YrF4IOg",
+     "title": "KISS N TELL (English Version)",
+     "artist": "aespa",
+     "thumbnail": "https://i.ytimg.com/vi/43q6YrF4IOg/mqdefault.jpg",
+     "duration": 166,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 25,
      "videoId": "Dp2xVG6YHf0",
      "title": "있어도 그만 없어도 그만",
      "artist": "MEOMURU",
@@ -245,40 +290,7 @@
      ]
     },
     {
-     "rank": 22,
-     "videoId": "43q6YrF4IOg",
-     "title": "KISS N TELL (English Version)",
-     "artist": "aespa",
-     "thumbnail": "https://i.ytimg.com/vi/43q6YrF4IOg/mqdefault.jpg",
-     "duration": 166,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 23,
-     "videoId": "9g9ZKNsECFQ",
-     "title": "■ 부산 갈매기 (문성재) | ROCK DANCE | Cover by 화란 (HWARAN) | 구독자 신청곡",
-     "artist": "​화란사운드® | 보컬화란",
-     "thumbnail": "https://i.ytimg.com/vi/9g9ZKNsECFQ/mqdefault.jpg",
-     "duration": 233,
-     "genres": [
-      "록"
-     ]
-    },
-    {
-     "rank": 24,
-     "videoId": "2zg2_mUQjEM",
-     "title": "When You Miss Me",
-     "artist": "PATEKO",
-     "thumbnail": "https://i.ytimg.com/vi/2zg2_mUQjEM/mqdefault.jpg",
-     "duration": 225,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 25,
+     "rank": 26,
      "videoId": "UE4MerlPymY",
      "title": "Be Happier Than Me",
      "artist": "Lim Ga Young",
@@ -289,7 +301,18 @@
      ]
     },
     {
-     "rank": 26,
+     "rank": 27,
+     "videoId": "9g9ZKNsECFQ",
+     "title": "■ 부산 갈매기 (문성재) | ROCK DANCE | Cover by 화란 (HWARAN) | 구독자 신청곡",
+     "artist": "​화란사운드® | 보컬화란",
+     "thumbnail": "https://i.ytimg.com/vi/9g9ZKNsECFQ/mqdefault.jpg",
+     "duration": 233,
+     "genres": [
+      "록"
+     ]
+    },
+    {
+     "rank": 28,
      "videoId": "WSWdh_d5vRo",
      "title": "Aurora",
      "artist": "Monday Kiz",
@@ -301,7 +324,7 @@
      ]
     },
     {
-     "rank": 27,
+     "rank": 29,
      "videoId": "oKMGSLA1r5A",
      "title": "■ 청춘열차 (서울시스터즈) | Cover by 화란 | 락댄스 (ROCK DANCE) | HWARAN SOUND | 구독자 신청곡",
      "artist": "​화란사운드® | 보컬화란",
@@ -310,18 +333,7 @@
      "genres": []
     },
     {
-     "rank": 28,
-     "videoId": "0C4f_T-lFoc",
-     "title": "피아노(2026)",
-     "artist": "An Nyeong",
-     "thumbnail": "https://i.ytimg.com/vi/0C4f_T-lFoc/mqdefault.jpg",
-     "duration": 254,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 29,
+     "rank": 30,
      "videoId": "eCAJREgYyHs",
      "title": "Third Spring (feat. khaki)",
      "artist": "hayawn",
@@ -330,17 +342,6 @@
      "genres": [
       "팝",
       "R&B·소울"
-     ]
-    },
-    {
-     "rank": 30,
-     "videoId": "VpDK13o4JI8",
-     "title": "Sweet Dreams",
-     "artist": "TOMORROW X TOGETHER",
-     "thumbnail": "https://i.ytimg.com/vi/VpDK13o4JI8/mqdefault.jpg",
-     "duration": 186,
-     "genres": [
-      "팝"
      ]
     }
    ]
@@ -451,50 +452,6 @@
     },
     {
      "rank": 10,
-     "videoId": "M5IBpiyRe5s",
-     "title": "Ivan Bessonov (Young) | Frédéric Chopin – Ballade No. 1 in G Minor, Op. 23",
-     "artist": "Ivan Bessonov",
-     "thumbnail": "https://i.ytimg.com/vi/M5IBpiyRe5s/mqdefault.jpg",
-     "duration": 566,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 11,
-     "videoId": "1HKQtS9uVcg",
-     "title": "Mozart: Piano Sonata No. 14 in C minor, K. 457 / Kristian Bezuidenhout, fortepiano",
-     "artist": "Hochrhein Musikfestival Productions",
-     "thumbnail": "https://i.ytimg.com/vi/1HKQtS9uVcg/mqdefault.jpg",
-     "duration": 1160,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 12,
-     "videoId": "eLZ_vJhr_bk",
-     "title": "Schubert's Most Beautiful Melody \"Serenade\" | Animated Score",
-     "artist": "Nightscore Studios",
-     "thumbnail": "https://i.ytimg.com/vi/eLZ_vJhr_bk/mqdefault.jpg",
-     "duration": 390,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 13,
-     "videoId": "22Dxwwagpwo",
-     "title": "Vivaldi - The Four Seasons (Piano Collection)",
-     "artist": "Kassia",
-     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
-     "duration": 873,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 14,
      "videoId": "G0q0LFRXEHU",
      "title": "Handel's Passacaglia — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
      "artist": "Adagio Europa",
@@ -505,40 +462,51 @@
      ]
     },
     {
+     "rank": 11,
+     "videoId": "M5IBpiyRe5s",
+     "title": "Ivan Bessonov (Young) | Frédéric Chopin – Ballade No. 1 in G Minor, Op. 23",
+     "artist": "Ivan Bessonov",
+     "thumbnail": "https://i.ytimg.com/vi/M5IBpiyRe5s/mqdefault.jpg",
+     "duration": 566,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 12,
+     "videoId": "1HKQtS9uVcg",
+     "title": "Mozart: Piano Sonata No. 14 in C minor, K. 457 / Kristian Bezuidenhout, fortepiano",
+     "artist": "Hochrhein Musikfestival Productions",
+     "thumbnail": "https://i.ytimg.com/vi/1HKQtS9uVcg/mqdefault.jpg",
+     "duration": 1160,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 13,
+     "videoId": "eLZ_vJhr_bk",
+     "title": "Schubert's Most Beautiful Melody \"Serenade\" | Animated Score",
+     "artist": "Nightscore Studios",
+     "thumbnail": "https://i.ytimg.com/vi/eLZ_vJhr_bk/mqdefault.jpg",
+     "duration": 390,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 14,
+     "videoId": "22Dxwwagpwo",
+     "title": "Vivaldi - The Four Seasons (Piano Collection)",
+     "artist": "Kassia",
+     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
+     "duration": 873,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 15,
-     "videoId": "JifvIO4RlpY",
-     "title": "Lacrimosa: a música que Mozart morreu escrevendo",
-     "artist": "Melodia Classics",
-     "thumbnail": "https://i.ytimg.com/vi/JifvIO4RlpY/mqdefault.jpg",
-     "duration": 1190,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 16,
-     "videoId": "pBCoEE-BAYE",
-     "title": "Playing Bach Shouldn't Look This Easy",
-     "artist": "GuitarCody",
-     "thumbnail": "https://i.ytimg.com/vi/pBCoEE-BAYE/mqdefault.jpg",
-     "duration": 590,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 17,
-     "videoId": "Ti1LnSaT5t0",
-     "title": "Upbeat: Tchaikovsky's Symphony No. 4",
-     "artist": "Berliner Philharmoniker",
-     "thumbnail": "https://i.ytimg.com/vi/Ti1LnSaT5t0/mqdefault.jpg",
-     "duration": 854,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 18,
      "videoId": "yyomvABaKPk",
      "title": "Bach for Advent: Sleepers Wake, a 1600-Year-Old Hymn and Jesu Joy on Organ",
      "artist": "Organ Music & Orgelmuziek | Bach & more",
@@ -549,7 +517,51 @@
      ]
     },
     {
+     "rank": 16,
+     "videoId": "JifvIO4RlpY",
+     "title": "Lacrimosa: a música que Mozart morreu escrevendo",
+     "artist": "Melodia Classics",
+     "thumbnail": "https://i.ytimg.com/vi/JifvIO4RlpY/mqdefault.jpg",
+     "duration": 1190,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 17,
+     "videoId": "pBCoEE-BAYE",
+     "title": "Playing Bach Shouldn't Look This Easy",
+     "artist": "GuitarCody",
+     "thumbnail": "https://i.ytimg.com/vi/pBCoEE-BAYE/mqdefault.jpg",
+     "duration": 590,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 18,
+     "videoId": "Ti1LnSaT5t0",
+     "title": "Upbeat: Tchaikovsky's Symphony No. 4",
+     "artist": "Berliner Philharmoniker",
+     "thumbnail": "https://i.ytimg.com/vi/Ti1LnSaT5t0/mqdefault.jpg",
+     "duration": 854,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 19,
+     "videoId": "cr2pwfFbegk",
+     "title": "드뷔시 : 달빛 ｜ 전 세계를 홀린 프랑스의 젊은 거장, 더블베이스로 빚어낸 원테이크의 기적 (Double Bass. 마크 앙드레)",
+     "artist": "Let's Clay Classical Music 렛츠클레이 클래식",
+     "thumbnail": "https://i.ytimg.com/vi/cr2pwfFbegk/mqdefault.jpg",
+     "duration": 273,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 20,
      "videoId": "jSYuAPbtGV4",
      "title": "젊음의 확신 그리고 그림자, 슈베르트 피아노 소나타 D.850",
      "artist": "음악과 오디오 이야기_음오이",
@@ -560,7 +572,7 @@
      ]
     },
     {
-     "rank": 20,
+     "rank": 21,
      "videoId": "JpV62brmbV0",
      "title": "Hélène Grimaud, Claudio Abbado - Rachmaninoff: Piano Concerto No. 2: I. Moderato (Excerpt - Opening)",
      "artist": "Deutsche Grammophon - DG",
@@ -571,7 +583,7 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 22,
      "videoId": "G_4UOiAz0xU",
      "title": "RAVEL TRANSFORMED | Alborada del gracioso – Nareh Arghamanyan",
      "artist": "Nareh Arghamanyan",
@@ -582,7 +594,7 @@
      ]
     },
     {
-     "rank": 22,
+     "rank": 23,
      "videoId": "mVeQaWFc2Mc",
      "title": "Niccolò Paganini - La Campanella (The Little Bell)",
      "artist": "Symphony of the Saints",
@@ -593,7 +605,7 @@
      ]
     },
     {
-     "rank": 23,
+     "rank": 24,
      "videoId": "EKL4FLAxke8",
      "title": "The marvelous beauty of Claudio Arrau's Beethoven Waldstein Sonata",
      "artist": "tonebase Piano",
@@ -604,7 +616,7 @@
      ]
     },
     {
-     "rank": 24,
+     "rank": 25,
      "videoId": "8av5S-fLvqk",
      "title": "How I Turned the Nokia Ringtone into Bach",
      "artist": "Lucas Brar",
@@ -615,7 +627,7 @@
      ]
     },
     {
-     "rank": 25,
+     "rank": 26,
      "videoId": "IombzOqaHNQ",
      "title": "Antonio Vivaldi violin concerto rv 204 in D major  Luca Ranzato, Interpreti Veneziani",
      "artist": "DivA",
@@ -626,23 +638,12 @@
      ]
     },
     {
-     "rank": 26,
+     "rank": 27,
      "videoId": "n_lmyhNxKpI",
      "title": "BACH Toccata & Fugue in D Minor - Paul Jacobs, organ",
      "artist": "Paul Jacobs Organ",
      "thumbnail": "https://i.ytimg.com/vi/n_lmyhNxKpI/mqdefault.jpg",
      "duration": 576,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 27,
-     "videoId": "cr2pwfFbegk",
-     "title": "드뷔시 : 달빛 ｜ 전 세계를 홀린 프랑스의 젊은 거장, 더블베이스로 빚어낸 원테이크의 기적 (Double Bass. 마크 앙드레)",
-     "artist": "Let's Clay Classical Music 렛츠클레이 클래식",
-     "thumbnail": "https://i.ytimg.com/vi/cr2pwfFbegk/mqdefault.jpg",
-     "duration": 273,
      "genres": [
       "클래식"
      ]
