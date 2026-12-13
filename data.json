@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:00+09:00",
+ "updated": "2026-12-13T18:04+09:00",
  "charts": [
   {
    "id": "kr",
@@ -65,13 +65,14 @@
     },
     {
      "rank": 6,
-     "videoId": "PuJRiSCuOnI",
-     "title": "In My Head",
-     "artist": "TAEYEON",
-     "thumbnail": "https://i.ytimg.com/vi/PuJRiSCuOnI/mqdefault.jpg",
-     "duration": 127,
+     "videoId": "TQLVa3iVtTw",
+     "title": "OK OK OK (Feat. ZICO)",
+     "artist": "Sik-K",
+     "thumbnail": "https://i.ytimg.com/vi/TQLVa3iVtTw/mqdefault.jpg",
+     "duration": 178,
      "genres": [
-      "팝"
+      "팝",
+      "힙합"
      ]
     },
     {
@@ -88,34 +89,33 @@
     },
     {
      "rank": 8,
-     "videoId": "TQLVa3iVtTw",
-     "title": "OK OK OK (Feat. ZICO)",
-     "artist": "Sik-K",
-     "thumbnail": "https://i.ytimg.com/vi/TQLVa3iVtTw/mqdefault.jpg",
-     "duration": 178,
+     "videoId": "OLpUvNGm124",
+     "title": "Love TWO",
+     "artist": "Roy Kim",
+     "thumbnail": "https://i.ytimg.com/vi/OLpUvNGm124/mqdefault.jpg",
+     "duration": 313,
      "genres": [
-      "팝",
-      "힙합"
+      "팝"
      ]
     },
     {
      "rank": 9,
-     "videoId": "rhpcH2IwNYg",
-     "title": "The Guest",
-     "artist": "AKMU",
-     "thumbnail": "https://i.ytimg.com/vi/rhpcH2IwNYg/mqdefault.jpg",
-     "duration": 216,
+     "videoId": "PuJRiSCuOnI",
+     "title": "In My Head",
+     "artist": "TAEYEON",
+     "thumbnail": "https://i.ytimg.com/vi/PuJRiSCuOnI/mqdefault.jpg",
+     "duration": 127,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 10,
-     "videoId": "-ov83ClxtSI",
-     "title": "Unspecial",
-     "artist": "TAEYEON",
-     "thumbnail": "https://i.ytimg.com/vi/-ov83ClxtSI/mqdefault.jpg",
-     "duration": 198,
+     "videoId": "AdY4Py_RwtM",
+     "title": "머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ",
+     "artist": "빡다혜dahye",
+     "thumbnail": "https://i.ytimg.com/vi/AdY4Py_RwtM/mqdefault.jpg",
+     "duration": 191,
      "genres": [
       "팝"
      ]
@@ -133,6 +133,28 @@
     },
     {
      "rank": 12,
+     "videoId": "rhpcH2IwNYg",
+     "title": "The Guest",
+     "artist": "AKMU",
+     "thumbnail": "https://i.ytimg.com/vi/rhpcH2IwNYg/mqdefault.jpg",
+     "duration": 216,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 13,
+     "videoId": "-ov83ClxtSI",
+     "title": "Unspecial",
+     "artist": "TAEYEON",
+     "thumbnail": "https://i.ytimg.com/vi/-ov83ClxtSI/mqdefault.jpg",
+     "duration": 198,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 14,
      "videoId": "2zg2_mUQjEM",
      "title": "When You Miss Me",
      "artist": "PATEKO",
@@ -144,7 +166,7 @@
      ]
     },
     {
-     "rank": 13,
+     "rank": 15,
      "videoId": "djeymlHkHEo",
      "title": "My Wish",
      "artist": "D.O.",
@@ -155,18 +177,19 @@
      ]
     },
     {
-     "rank": 14,
-     "videoId": "AdY4Py_RwtM",
-     "title": "머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ",
-     "artist": "빡다혜dahye",
-     "thumbnail": "https://i.ytimg.com/vi/AdY4Py_RwtM/mqdefault.jpg",
-     "duration": 191,
+     "rank": 16,
+     "videoId": "JKtfFMmOsFc",
+     "title": "GO WITH THE FLOW (Feat. BewhY)",
+     "artist": "Sik-K",
+     "thumbnail": "https://i.ytimg.com/vi/JKtfFMmOsFc/mqdefault.jpg",
+     "duration": 184,
      "genres": [
-      "팝"
+      "팝",
+      "힙합"
      ]
     },
     {
-     "rank": 15,
+     "rank": 17,
      "videoId": "kf4KuQvd8eY",
      "title": "I don′t mind",
      "artist": "LIPNINE",
@@ -178,7 +201,29 @@
      ]
     },
     {
-     "rank": 16,
+     "rank": 18,
+     "videoId": "fa0CE20a_9o",
+     "title": "Prelude",
+     "artist": "JEONG EUNJI",
+     "thumbnail": "https://i.ytimg.com/vi/fa0CE20a_9o/mqdefault.jpg",
+     "duration": 223,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 19,
+     "videoId": "zS-SjbX_GZs",
+     "title": "그때 우린",
+     "artist": "JI JIN SEOK",
+     "thumbnail": "https://i.ytimg.com/vi/zS-SjbX_GZs/mqdefault.jpg",
+     "duration": 235,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 20,
      "videoId": "IQI2qaqHFlg",
      "title": "GiiiRIP",
      "artist": "BIGBANG",
@@ -191,39 +236,7 @@
      ]
     },
     {
-     "rank": 17,
-     "videoId": "JKtfFMmOsFc",
-     "title": "GO WITH THE FLOW (Feat. BewhY)",
-     "artist": "Sik-K",
-     "thumbnail": "https://i.ytimg.com/vi/JKtfFMmOsFc/mqdefault.jpg",
-     "duration": 184,
-     "genres": [
-      "팝",
-      "힙합"
-     ]
-    },
-    {
-     "rank": 18,
-     "videoId": "OLpUvNGm124",
-     "title": "Love TWO",
-     "artist": "Roy Kim",
-     "thumbnail": "https://i.ytimg.com/vi/OLpUvNGm124/mqdefault.jpg",
-     "duration": 313,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 19,
-     "videoId": "k7dKLYE_NaY",
-     "title": "Spring After Winter",
-     "artist": "Blin",
-     "thumbnail": "https://i.ytimg.com/vi/k7dKLYE_NaY/mqdefault.jpg",
-     "duration": 189,
-     "genres": []
-    },
-    {
-     "rank": 20,
+     "rank": 21,
      "videoId": "KNxOsXS837E",
      "title": "BEEF",
      "artist": "Sik-K",
@@ -235,18 +248,25 @@
      ]
     },
     {
-     "rank": 21,
-     "videoId": "mmls-x8fVRs",
-     "title": "You Say It's Not Love",
-     "artist": "Yeoro",
-     "thumbnail": "https://i.ytimg.com/vi/mmls-x8fVRs/mqdefault.jpg",
-     "duration": 203,
-     "genres": [
-      "팝"
-     ]
+     "rank": 22,
+     "videoId": "dRhZs-8nMyA",
+     "title": "Could it be you?",
+     "artist": "Yeso",
+     "thumbnail": "https://i.ytimg.com/vi/dRhZs-8nMyA/mqdefault.jpg",
+     "duration": 226,
+     "genres": []
     },
     {
-     "rank": 22,
+     "rank": 23,
+     "videoId": "k7dKLYE_NaY",
+     "title": "Spring After Winter",
+     "artist": "Blin",
+     "thumbnail": "https://i.ytimg.com/vi/k7dKLYE_NaY/mqdefault.jpg",
+     "duration": 189,
+     "genres": []
+    },
+    {
+     "rank": 24,
      "videoId": "PhosUTeQREA",
      "title": "Tell Me It′s Okay",
      "artist": "Hajin",
@@ -257,7 +277,18 @@
      ]
     },
     {
-     "rank": 23,
+     "rank": 25,
+     "videoId": "mmls-x8fVRs",
+     "title": "You Say It's Not Love",
+     "artist": "Yeoro",
+     "thumbnail": "https://i.ytimg.com/vi/mmls-x8fVRs/mqdefault.jpg",
+     "duration": 203,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 26,
      "videoId": "SGunf5z9czI",
      "title": "White Snow (2027)",
      "artist": "gitae",
@@ -268,41 +299,18 @@
      ]
     },
     {
-     "rank": 24,
-     "videoId": "zS-SjbX_GZs",
-     "title": "그때 우린",
-     "artist": "JI JIN SEOK",
-     "thumbnail": "https://i.ytimg.com/vi/zS-SjbX_GZs/mqdefault.jpg",
-     "duration": 235,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 25,
-     "videoId": "XDZgfLuslXI",
-     "title": "I Tried to Unlove You",
-     "artist": "DOKO",
-     "thumbnail": "https://i.ytimg.com/vi/XDZgfLuslXI/mqdefault.jpg",
-     "duration": 194,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 26,
-     "videoId": "z_yOtIX4Atw",
-     "title": "What I Want To Hear From You",
-     "artist": "PATEKO",
-     "thumbnail": "https://i.ytimg.com/vi/z_yOtIX4Atw/mqdefault.jpg",
-     "duration": 205,
-     "genres": [
-      "팝",
-      "R&B·소울"
-     ]
-    },
-    {
      "rank": 27,
+     "videoId": "jLU9OJI9YZ4",
+     "title": "Eve's Warning",
+     "artist": "YENA",
+     "thumbnail": "https://i.ytimg.com/vi/jLU9OJI9YZ4/mqdefault.jpg",
+     "duration": 253,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 28,
      "videoId": "1KH0WvbAufg",
      "title": "One Small Day",
      "artist": "PATEKO",
@@ -314,36 +322,26 @@
      ]
     },
     {
-     "rank": 28,
-     "videoId": "fa0CE20a_9o",
-     "title": "Prelude",
-     "artist": "JEONG EUNJI",
-     "thumbnail": "https://i.ytimg.com/vi/fa0CE20a_9o/mqdefault.jpg",
-     "duration": 223,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
      "rank": 29,
-     "videoId": "CmcQx1_oR7M",
-     "title": "Only Lover",
-     "artist": "TAEYEON",
-     "thumbnail": "https://i.ytimg.com/vi/CmcQx1_oR7M/mqdefault.jpg",
-     "duration": 181,
+     "videoId": "XDZgfLuslXI",
+     "title": "I Tried to Unlove You",
+     "artist": "DOKO",
+     "thumbnail": "https://i.ytimg.com/vi/XDZgfLuslXI/mqdefault.jpg",
+     "duration": 194,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 30,
-     "videoId": "nVf33gA_rMk",
-     "title": "White Winter(2027)",
-     "artist": "Ashatree",
-     "thumbnail": "https://i.ytimg.com/vi/nVf33gA_rMk/mqdefault.jpg",
-     "duration": 194,
+     "videoId": "z_yOtIX4Atw",
+     "title": "What I Want To Hear From You",
+     "artist": "PATEKO",
+     "thumbnail": "https://i.ytimg.com/vi/z_yOtIX4Atw/mqdefault.jpg",
+     "duration": 205,
      "genres": [
-      "팝"
+      "팝",
+      "R&B·소울"
      ]
     }
    ]
@@ -355,17 +353,6 @@
    "items": [
     {
      "rank": 1,
-     "videoId": "7mVc8CL2mws",
-     "title": "Lang Lang - Beethoven: Piano Concerto No. 5 in E-Flat Major \"Emperor\": II. Adagio un poco moto",
-     "artist": "LangLangVEVO",
-     "thumbnail": "https://i.ytimg.com/vi/7mVc8CL2mws/mqdefault.jpg",
-     "duration": 514,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 2,
      "videoId": "nG6-FOlbrWo",
      "title": "Rayssa e Ravel - Nascer de Novo | Unindo Gerações",
      "artist": "Rayssa e Ravel",
@@ -376,7 +363,7 @@
      ]
     },
     {
-     "rank": 3,
+     "rank": 2,
      "videoId": "cr2pwfFbegk",
      "title": "드뷔시 : 달빛 ｜ 전 세계를 홀린 프랑스의 젊은 거장, 더블베이스로 빚어낸 원테이크의 기적 (Double Bass. 마크 앙드레)",
      "artist": "Let's Clay Classical Music 렛츠클레이 클래식",
@@ -387,7 +374,7 @@
      ]
     },
     {
-     "rank": 4,
+     "rank": 3,
      "videoId": "G0q0LFRXEHU",
      "title": "Handel's Passacaglia — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
      "artist": "Adagio Europa",
@@ -398,7 +385,7 @@
      ]
     },
     {
-     "rank": 5,
+     "rank": 4,
      "videoId": "CutolxH_h-M",
      "title": "Schubert–Liszt – Ständchen | Rachel Naomi Kudo, Piano",
      "artist": "Rachel Naomi Kudo",
@@ -409,7 +396,7 @@
      ]
     },
     {
-     "rank": 6,
+     "rank": 5,
      "videoId": "BUpyPZty1wk",
      "title": "Schubert Rondo in A Major for Violin and Strings | Ilva Eigus - Eurasian Soloists",
      "artist": "ILVA EIGUS",
@@ -420,7 +407,7 @@
      ]
     },
     {
-     "rank": 7,
+     "rank": 6,
      "videoId": "22Dxwwagpwo",
      "title": "Vivaldi - The Four Seasons (Piano Collection)",
      "artist": "Kassia",
@@ -431,7 +418,7 @@
      ]
     },
     {
-     "rank": 8,
+     "rank": 7,
      "videoId": "yyomvABaKPk",
      "title": "Bach for Advent: Sleepers Wake, a 1600-Year-Old Hymn and Jesu Joy on Organ",
      "artist": "Organ Music & Orgelmuziek | Bach & more",
@@ -442,7 +429,7 @@
      ]
     },
     {
-     "rank": 9,
+     "rank": 8,
      "videoId": "psi14OBuhMA",
      "title": "Así sonaría Bach si hubiera tenido un sintetizador: Wendy Carlos",
      "artist": "Central Sonora",
@@ -453,7 +440,7 @@
      ]
     },
     {
-     "rank": 10,
+     "rank": 9,
      "videoId": "UXahdhuU8io",
      "title": "Mozart était-il UN PRODIGE ?",
      "artist": "Florent Garcia",
@@ -464,7 +451,7 @@
      ]
     },
     {
-     "rank": 11,
+     "rank": 10,
      "videoId": "JifvIO4RlpY",
      "title": "Lacrimosa: a música que Mozart morreu escrevendo",
      "artist": "Melodia Classics",
@@ -475,7 +462,7 @@
      ]
     },
     {
-     "rank": 12,
+     "rank": 11,
      "videoId": "uAOVH_OpJ48",
      "title": "Libera - Eternal Source of Light Divine (Handel) | Official Music Video",
      "artist": "Libera Official",
@@ -486,7 +473,7 @@
      ]
     },
     {
-     "rank": 13,
+     "rank": 12,
      "videoId": "Ti1LnSaT5t0",
      "title": "Upbeat: Tchaikovsky's Symphony No. 4",
      "artist": "Berliner Philharmoniker",
@@ -497,7 +484,7 @@
      ]
     },
     {
-     "rank": 14,
+     "rank": 13,
      "videoId": "z-LyC4oV4NM",
      "title": "Waltz of the Flowers (The Nutcracker) – Berliner Philharmoniker, Simon Rattle",
      "artist": "Warner Classics",
@@ -508,18 +495,7 @@
      ]
     },
     {
-     "rank": 15,
-     "videoId": "mVeQaWFc2Mc",
-     "title": "Niccolò Paganini - La Campanella (The Little Bell)",
-     "artist": "Symphony of the Saints",
-     "thumbnail": "https://i.ytimg.com/vi/mVeQaWFc2Mc/mqdefault.jpg",
-     "duration": 324,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 16,
+     "rank": 14,
      "videoId": "4N-tu-bqLWc",
      "title": "Franz Liszt: Rhapsody | Christina Grigoryants | Live Piano Soirée",
      "artist": "Pianist Christina Grigoryants",
@@ -530,7 +506,7 @@
      ]
     },
     {
-     "rank": 17,
+     "rank": 15,
      "videoId": "hyvm-Hy2suQ",
      "title": "Sonata ao Luar: o segredo que Beethoven escondeu de todos",
      "artist": "Melodia Classics",
@@ -541,7 +517,7 @@
      ]
     },
     {
-     "rank": 18,
+     "rank": 16,
      "videoId": "aweKQGW6Ihc",
      "title": "Teotronico suona la Sonata al chiaro di luna di Beethoven 🎹 a @LucillaKids",
      "artist": "Alman Kids",
@@ -552,18 +528,7 @@
      ]
     },
     {
-     "rank": 19,
-     "videoId": "EKL4FLAxke8",
-     "title": "The marvelous beauty of Claudio Arrau's Beethoven Waldstein Sonata",
-     "artist": "tonebase Piano",
-     "thumbnail": "https://i.ytimg.com/vi/EKL4FLAxke8/mqdefault.jpg",
-     "duration": 924,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 20,
+     "rank": 17,
      "videoId": "IombzOqaHNQ",
      "title": "Antonio Vivaldi violin concerto rv 204 in D major  Luca Ranzato, Interpreti Veneziani",
      "artist": "DivA",
@@ -574,7 +539,18 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 18,
+     "videoId": "EKL4FLAxke8",
+     "title": "The marvelous beauty of Claudio Arrau's Beethoven Waldstein Sonata",
+     "artist": "tonebase Piano",
+     "thumbnail": "https://i.ytimg.com/vi/EKL4FLAxke8/mqdefault.jpg",
+     "duration": 924,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 19,
      "videoId": "nfFgyBhfcrA",
      "title": "Bach - Trio Sonata in C major BWV 1032r | Netherlands Bach Society",
      "artist": "Netherlands Bach Society",
@@ -585,7 +561,7 @@
      ]
     },
     {
-     "rank": 22,
+     "rank": 20,
      "videoId": "jatz9-45UdA",
      "title": "70세 독주회를 꿈꾸는 60대의 피아노 도전 | 바흐 프렐류드, 바흐 인벤션, 길록 에올리안 하프",
      "artist": "박여사의 스마트한 도전",
@@ -596,7 +572,7 @@
      ]
     },
     {
-     "rank": 23,
+     "rank": 21,
      "videoId": "G_4UOiAz0xU",
      "title": "RAVEL TRANSFORMED | Alborada del gracioso – Nareh Arghamanyan",
      "artist": "Nareh Arghamanyan",
@@ -607,7 +583,7 @@
      ]
     },
     {
-     "rank": 24,
+     "rank": 22,
      "videoId": "n_lmyhNxKpI",
      "title": "BACH Toccata & Fugue in D Minor - Paul Jacobs, organ",
      "artist": "Paul Jacobs Organ",
@@ -618,18 +594,7 @@
      ]
     },
     {
-     "rank": 25,
-     "videoId": "8av5S-fLvqk",
-     "title": "How I Turned the Nokia Ringtone into Bach",
-     "artist": "Lucas Brar",
-     "thumbnail": "https://i.ytimg.com/vi/8av5S-fLvqk/mqdefault.jpg",
-     "duration": 282,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 26,
+     "rank": 23,
      "videoId": "L-xcN_5rKK8",
      "title": "Pas de deux - Andante maestoso (The Nutcracker) – Berliner Philharmoniker, Simon Rattle",
      "artist": "Warner Classics",
@@ -640,7 +605,29 @@
      ]
     },
     {
-     "rank": 27,
+     "rank": 24,
+     "videoId": "8av5S-fLvqk",
+     "title": "How I Turned the Nokia Ringtone into Bach",
+     "artist": "Lucas Brar",
+     "thumbnail": "https://i.ytimg.com/vi/8av5S-fLvqk/mqdefault.jpg",
+     "duration": 282,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 25,
+     "videoId": "y3WwmwO2SZ8",
+     "title": "Bach: Sinfonia | When Heaven Sings to Silent Earth | Christmas Oratorio",
+     "artist": "zevnikov",
+     "thumbnail": "https://i.ytimg.com/vi/y3WwmwO2SZ8/mqdefault.jpg",
+     "duration": 319,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 26,
      "videoId": "zje2rIMj564",
      "title": "Ivan Bessonov (Young) L. van Beethoven - Piano Sonata N 8 in C minor Op 13 \"Pathétique\"  I. Movement",
      "artist": "Ivan Bessonov",
@@ -651,18 +638,18 @@
      ]
     },
     {
-     "rank": 28,
-     "videoId": "ofM5-p4Kxqk",
-     "title": "Bach - Lasset uns mit Jesu ziehen BWV 481 - Johannsen & Van Doeselaar | Netherlands Bach Society",
-     "artist": "Netherlands Bach Society",
-     "thumbnail": "https://i.ytimg.com/vi/ofM5-p4Kxqk/mqdefault.jpg",
-     "duration": 270,
+     "rank": 27,
+     "videoId": "bOulKBVuvac",
+     "title": "Ju - Legends (Mozart No. 40)",
+     "artist": "Ju.",
+     "thumbnail": "https://i.ytimg.com/vi/bOulKBVuvac/mqdefault.jpg",
+     "duration": 258,
      "genres": [
       "클래식"
      ]
     },
     {
-     "rank": 29,
+     "rank": 28,
      "videoId": "Gh0SW5XmDdA",
      "title": "Beethoven's Mind Games",
      "artist": "MusicTheoryFiles",
@@ -673,18 +660,29 @@
      ]
     },
     {
+     "rank": 29,
+     "videoId": "AFB7FFXNzII",
+     "title": "How Zukerman Makes Brahms Sound Bigger",
+     "artist": "tonebase Violin",
+     "thumbnail": "https://i.ytimg.com/vi/AFB7FFXNzII/mqdefault.jpg",
+     "duration": 443,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 30,
-     "videoId": "bOulKBVuvac",
-     "title": "Ju - Legends (Mozart No. 40)",
-     "artist": "Ju.",
-     "thumbnail": "https://i.ytimg.com/vi/bOulKBVuvac/mqdefault.jpg",
-     "duration": 258,
+     "videoId": "tro54gVJZ-I",
+     "title": "Tchaikovsky - Valse Sentimentale",
+     "artist": "TSOM",
+     "thumbnail": "https://i.ytimg.com/vi/tro54gVJZ-I/mqdefault.jpg",
+     "duration": 286,
      "genres": [
       "클래식"
      ]
     }
    ],
-   "refreshed": "2026-12-12"
+   "refreshed": "2026-12-13"
   },
   {
    "id": "oldies",
