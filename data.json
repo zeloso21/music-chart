@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:22+09:00",
+ "updated": "2026-12-25T10:14+09:00",
  "charts": [
   {
    "id": "kr",
@@ -32,7 +32,7 @@
      "rank": 3,
      "videoId": "9JDNRo4SbFg",
      "title": "Farewall For Myself",
-     "artist": "Release",
+     "artist": "MINAMI",
      "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/mqdefault.jpg",
      "duration": 260,
      "genres": [
@@ -41,28 +41,17 @@
     },
     {
      "rank": 4,
-     "videoId": "GloRdus61bw",
-     "title": "A Beautiful Farewell",
-     "artist": "slowly",
-     "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/mqdefault.jpg",
-     "duration": 246,
+     "videoId": "I0OJc7eKY3E",
+     "title": "Love Options",
+     "artist": "Release",
+     "thumbnail": "https://i.ytimg.com/vi/I0OJc7eKY3E/mqdefault.jpg",
+     "duration": 195,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 5,
-     "videoId": "R7cHKQ2rw7w",
-     "title": "Good night (Feat. ASH ISLAND)",
-     "artist": "BE'O",
-     "thumbnail": "https://i.ytimg.com/vi/R7cHKQ2rw7w/mqdefault.jpg",
-     "duration": 160,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 6,
      "videoId": "f57u0TtDYgY",
      "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
      "artist": "KYOE",
@@ -73,51 +62,7 @@
      ]
     },
     {
-     "rank": 7,
-     "videoId": "kqW00xucSkU",
-     "title": "Words I Didn′t Mean",
-     "artist": "RYU MIN HEE",
-     "thumbnail": "https://i.ytimg.com/vi/kqW00xucSkU/mqdefault.jpg",
-     "duration": 202,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 8,
-     "videoId": "12s3TIigzeI",
-     "title": "Love is Blind (Feat. Jung Kook of BTS)",
-     "artist": "CODE KUNST",
-     "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
-     "duration": 198,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 9,
-     "videoId": "rIYlA2j5WBI",
-     "title": "Unprepared Breakup",
-     "artist": "John Park",
-     "thumbnail": "https://i.ytimg.com/vi/rIYlA2j5WBI/mqdefault.jpg",
-     "duration": 276,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 10,
-     "videoId": "M3ubvEQqq-o",
-     "title": "영원을 너와 함께",
-     "artist": "정 점",
-     "thumbnail": "https://i.ytimg.com/vi/M3ubvEQqq-o/mqdefault.jpg",
-     "duration": 196,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 11,
+     "rank": 6,
      "videoId": "Ins4TkjnjHo",
      "title": "최유리, 진영 - 생각을 멈추다 보면 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
      "artist": "최유리 Choi Yu Ree",
@@ -128,7 +73,40 @@
      ]
     },
     {
-     "rank": 12,
+     "rank": 7,
+     "videoId": "GloRdus61bw",
+     "title": "A Beautiful Farewell",
+     "artist": "slowly",
+     "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/mqdefault.jpg",
+     "duration": 246,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 8,
+     "videoId": "R7cHKQ2rw7w",
+     "title": "Good night (Feat. ASH ISLAND)",
+     "artist": "BE'O",
+     "thumbnail": "https://i.ytimg.com/vi/R7cHKQ2rw7w/mqdefault.jpg",
+     "duration": 160,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 9,
+     "videoId": "kqW00xucSkU",
+     "title": "Words I Didn′t Mean",
+     "artist": "RYU MIN HEE",
+     "thumbnail": "https://i.ytimg.com/vi/kqW00xucSkU/mqdefault.jpg",
+     "duration": 202,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 10,
      "videoId": "bHDAdWZ7UYY",
      "title": "Going Home",
      "artist": "엠씨더맥스(M.C THE MAX)",
@@ -139,12 +117,34 @@
      ]
     },
     {
+     "rank": 11,
+     "videoId": "H42iGjz3W4Y",
+     "title": "Trying to say goodbye",
+     "artist": "Jeon Sang Keun",
+     "thumbnail": "https://i.ytimg.com/vi/H42iGjz3W4Y/mqdefault.jpg",
+     "duration": 253,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 12,
+     "videoId": "12s3TIigzeI",
+     "title": "Love is Blind (Feat. Jung Kook of BTS)",
+     "artist": "CODE KUNST",
+     "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
+     "duration": 198,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
      "rank": 13,
-     "videoId": "iOVG_YUNvU4",
-     "title": "long for you",
-     "artist": "Stray Kids",
-     "thumbnail": "https://i.ytimg.com/vi/iOVG_YUNvU4/mqdefault.jpg",
-     "duration": 143,
+     "videoId": "rIYlA2j5WBI",
+     "title": "Unprepared Breakup",
+     "artist": "John Park",
+     "thumbnail": "https://i.ytimg.com/vi/rIYlA2j5WBI/mqdefault.jpg",
+     "duration": 276,
      "genres": [
       "팝"
      ]
@@ -160,17 +160,49 @@
     },
     {
      "rank": 15,
-     "videoId": "MLYRryjrFjk",
-     "title": "Okay!",
-     "artist": "JAEHA",
-     "thumbnail": "https://i.ytimg.com/vi/MLYRryjrFjk/mqdefault.jpg",
-     "duration": 213,
+     "videoId": "iOVG_YUNvU4",
+     "title": "long for you",
+     "artist": "Stray Kids",
+     "thumbnail": "https://i.ytimg.com/vi/iOVG_YUNvU4/mqdefault.jpg",
+     "duration": 143,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 16,
+     "videoId": "M3ubvEQqq-o",
+     "title": "영원을 너와 함께",
+     "artist": "정 점",
+     "thumbnail": "https://i.ytimg.com/vi/M3ubvEQqq-o/mqdefault.jpg",
+     "duration": 196,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 17,
+     "videoId": "MLYRryjrFjk",
+     "title": "Okay!",
+     "artist": "JAEHA",
+     "thumbnail": "https://i.ytimg.com/vi/MLYRryjrFjk/mqdefault.jpg",
+     "duration": 213,
+     "genres": [
+      "팝",
+      "R&B·소울"
+     ]
+    },
+    {
+     "rank": 18,
+     "videoId": "jPmc-OH3K1o",
+     "title": "Forget Me Not",
+     "artist": "Jang Beom June",
+     "thumbnail": "https://i.ytimg.com/vi/jPmc-OH3K1o/mqdefault.jpg",
+     "duration": 205,
+     "genres": []
+    },
+    {
+     "rank": 19,
      "videoId": "OLpUvNGm124",
      "title": "Love TWO",
      "artist": "Roy Kim",
@@ -181,125 +213,7 @@
      ]
     },
     {
-     "rank": 17,
-     "videoId": "jPmc-OH3K1o",
-     "title": "Forget Me Not",
-     "artist": "Jang Beom June",
-     "thumbnail": "https://i.ytimg.com/vi/jPmc-OH3K1o/mqdefault.jpg",
-     "duration": 205,
-     "genres": []
-    },
-    {
-     "rank": 18,
-     "videoId": "I0OJc7eKY3E",
-     "title": "Love Options",
-     "artist": "Release",
-     "thumbnail": "https://i.ytimg.com/vi/I0OJc7eKY3E/mqdefault.jpg",
-     "duration": 195,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 19,
-     "videoId": "kmqrGWoJifM",
-     "title": "Don't call it love",
-     "artist": "WIZ",
-     "thumbnail": "https://i.ytimg.com/vi/kmqrGWoJifM/mqdefault.jpg",
-     "duration": 337,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
      "rank": 20,
-     "videoId": "wMGpj3HZjHE",
-     "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
-     "artist": "ILLIT",
-     "thumbnail": "https://i.ytimg.com/vi/wMGpj3HZjHE/mqdefault.jpg",
-     "duration": 185,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 21,
-     "videoId": "50lYGY3F8_s",
-     "title": "꿈꾸던 어른이 되었나요 (김광석)",
-     "artist": "커버",
-     "thumbnail": "https://i.ytimg.com/vi/50lYGY3F8_s/mqdefault.jpg",
-     "duration": 255,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 22,
-     "videoId": "YWtsMWYu5bA",
-     "title": "Dear Sleepless Me",
-     "artist": "Jin Min Ho",
-     "thumbnail": "https://i.ytimg.com/vi/YWtsMWYu5bA/mqdefault.jpg",
-     "duration": 238,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 23,
-     "videoId": "vzs2oZKzUAQ",
-     "title": "Baby, can’t you see?",
-     "artist": "Chan",
-     "thumbnail": "https://i.ytimg.com/vi/vzs2oZKzUAQ/mqdefault.jpg",
-     "duration": 197,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 24,
-     "videoId": "8bYeqF9EqN8",
-     "title": "After A Long Time",
-     "artist": "Jung Seung Hwan",
-     "thumbnail": "https://i.ytimg.com/vi/8bYeqF9EqN8/mqdefault.jpg",
-     "duration": 264,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 25,
-     "videoId": "pFoWG2lKtqA",
-     "title": "Still Here",
-     "artist": "Joo Woojae",
-     "thumbnail": "https://i.ytimg.com/vi/pFoWG2lKtqA/mqdefault.jpg",
-     "duration": 248,
-     "genres": []
-    },
-    {
-     "rank": 26,
-     "videoId": "TQLVa3iVtTw",
-     "title": "OK OK OK (Feat. ZICO)",
-     "artist": "Sik-K",
-     "thumbnail": "https://i.ytimg.com/vi/TQLVa3iVtTw/mqdefault.jpg",
-     "duration": 178,
-     "genres": [
-      "팝",
-      "힙합"
-     ]
-    },
-    {
-     "rank": 27,
-     "videoId": "TGPA37jWtJg",
-     "title": "참을 수 없는 건 이별뿐이라서",
-     "artist": "Lee yoon hee",
-     "thumbnail": "https://i.ytimg.com/vi/TGPA37jWtJg/mqdefault.jpg",
-     "duration": 236,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 28,
      "videoId": "FTFBi3-ZTpE",
      "title": "미제 (untitled)",
      "artist": "Stray Kids",
@@ -310,19 +224,38 @@
      ]
     },
     {
-     "rank": 29,
-     "videoId": "EjcP7B2FyXU",
-     "title": "hayawn day (Prod. hayawn)",
-     "artist": "E.ul",
-     "thumbnail": "https://i.ytimg.com/vi/EjcP7B2FyXU/mqdefault.jpg",
-     "duration": 210,
+     "rank": 21,
+     "videoId": "pFoWG2lKtqA",
+     "title": "Still Here",
+     "artist": "Joo Woojae",
+     "thumbnail": "https://i.ytimg.com/vi/pFoWG2lKtqA/mqdefault.jpg",
+     "duration": 248,
+     "genres": []
+    },
+    {
+     "rank": 22,
+     "videoId": "wMGpj3HZjHE",
+     "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
+     "artist": "ILLIT",
+     "thumbnail": "https://i.ytimg.com/vi/wMGpj3HZjHE/mqdefault.jpg",
+     "duration": 185,
      "genres": [
-      "팝",
-      "인디"
+      "팝"
      ]
     },
     {
-     "rank": 30,
+     "rank": 23,
+     "videoId": "kmqrGWoJifM",
+     "title": "Don't call it love",
+     "artist": "WIZ",
+     "thumbnail": "https://i.ytimg.com/vi/kmqrGWoJifM/mqdefault.jpg",
+     "duration": 337,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 24,
      "videoId": "eOTDLJYFHNU",
      "title": "최유리, 로이킴 - 잘 지내자, 우리 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
      "artist": "최유리 Choi Yu Ree",
@@ -330,6 +263,73 @@
      "duration": 274,
      "genres": [
       "팝"
+     ]
+    },
+    {
+     "rank": 25,
+     "videoId": "50lYGY3F8_s",
+     "title": "꿈꾸던 어른이 되었나요 (김광석)",
+     "artist": "커버",
+     "thumbnail": "https://i.ytimg.com/vi/50lYGY3F8_s/mqdefault.jpg",
+     "duration": 255,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 26,
+     "videoId": "YWtsMWYu5bA",
+     "title": "Dear Sleepless Me",
+     "artist": "Jin Min Ho",
+     "thumbnail": "https://i.ytimg.com/vi/YWtsMWYu5bA/mqdefault.jpg",
+     "duration": 238,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 27,
+     "videoId": "vzs2oZKzUAQ",
+     "title": "Baby, can’t you see?",
+     "artist": "Chan",
+     "thumbnail": "https://i.ytimg.com/vi/vzs2oZKzUAQ/mqdefault.jpg",
+     "duration": 197,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 28,
+     "videoId": "8bYeqF9EqN8",
+     "title": "After A Long Time",
+     "artist": "Jung Seung Hwan",
+     "thumbnail": "https://i.ytimg.com/vi/8bYeqF9EqN8/mqdefault.jpg",
+     "duration": 264,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 29,
+     "videoId": "Hi-wrNLMHgM",
+     "title": "이승환 + 박정현  '천 일 동안'",
+     "artist": "이승환 LEE SEUNG HWAN",
+     "thumbnail": "https://i.ytimg.com/vi/Hi-wrNLMHgM/mqdefault.jpg",
+     "duration": 345,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 30,
+     "videoId": "TQLVa3iVtTw",
+     "title": "OK OK OK (Feat. ZICO)",
+     "artist": "Sik-K",
+     "thumbnail": "https://i.ytimg.com/vi/TQLVa3iVtTw/mqdefault.jpg",
+     "duration": 178,
+     "genres": [
+      "팝",
+      "힙합"
      ]
     }
    ]
@@ -374,22 +374,22 @@
     },
     {
      "rank": 4,
-     "videoId": "22Dxwwagpwo",
-     "title": "Vivaldi - The Four Seasons (Piano Collection)",
-     "artist": "Kassia",
-     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
-     "duration": 873,
+     "videoId": "y3WwmwO2SZ8",
+     "title": "Bach: Sinfonia | When Heaven Sings to Silent Earth | Christmas Oratorio",
+     "artist": "zevnikov",
+     "thumbnail": "https://i.ytimg.com/vi/y3WwmwO2SZ8/mqdefault.jpg",
+     "duration": 319,
      "genres": [
       "클래식"
      ]
     },
     {
      "rank": 5,
-     "videoId": "y3WwmwO2SZ8",
-     "title": "Bach: Sinfonia | When Heaven Sings to Silent Earth | Christmas Oratorio",
-     "artist": "zevnikov",
-     "thumbnail": "https://i.ytimg.com/vi/y3WwmwO2SZ8/mqdefault.jpg",
-     "duration": 319,
+     "videoId": "22Dxwwagpwo",
+     "title": "Vivaldi - The Four Seasons (Piano Collection)",
+     "artist": "Kassia",
+     "thumbnail": "https://i.ytimg.com/vi/22Dxwwagpwo/mqdefault.jpg",
+     "duration": 873,
      "genres": [
       "클래식"
      ]
@@ -550,6 +550,17 @@
     },
     {
      "rank": 20,
+     "videoId": "5CV4yklgRDQ",
+     "title": "Paganini: o violinista que vendeu a alma ao diabo?",
+     "artist": "Melodia Classics",
+     "thumbnail": "https://i.ytimg.com/vi/5CV4yklgRDQ/mqdefault.jpg",
+     "duration": 1165,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 21,
      "videoId": "KbFNuWt0aeA",
      "title": "VIVALDI | (Early?) Violin Concerto RV 318 in G minor, Op. 6 No. 3 | Original print, 1719",
      "artist": "Del Vivaldi",
@@ -560,7 +571,7 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 22,
      "videoId": "lkN-JClSXRk",
      "title": "Augustin Hadelich, Pablo Villegas play Paganini \"Moses Fantasy on the G String\" - Violin and Guitar",
      "artist": "Augustin Hadelich",
@@ -571,7 +582,7 @@
      ]
     },
     {
-     "rank": 22,
+     "rank": 23,
      "videoId": "gp4w1Cx_trc",
      "title": "Concert Pianist SHOCKED by Pletnev's performance of Rachmaninoff (Prelude in D, Op. 23 no. 4)",
      "artist": "Peterson Piano Academy",
@@ -582,7 +593,7 @@
      ]
     },
     {
-     "rank": 23,
+     "rank": 24,
      "videoId": "x7uiQhkw0Y4",
      "title": "임윤찬 함부르크 엘프필하모니 데뷔 평론 / 모차르트 소나타 2차 사이클 / '터키 행진곡'의 기적",
      "artist": "크레이지 클래식 김기자",
@@ -593,29 +604,7 @@
      ]
     },
     {
-     "rank": 24,
-     "videoId": "U7NmQWXQaso",
-     "title": "100번 연습한 라흐마니노프, 처음부터 끝까지｜전주곡 Op.23 No.5 악보와 함께",
-     "artist": "또모TOWMOO",
-     "thumbnail": "https://i.ytimg.com/vi/U7NmQWXQaso/mqdefault.jpg",
-     "duration": 511,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
      "rank": 25,
-     "videoId": "JwsvpruQI78",
-     "title": "Yunchan Lim: Unconventional Mozart Beyond the Mold | Highlights Sonata No. 7 & Turkish March",
-     "artist": "Salon de muse살롱드뮤즈",
-     "thumbnail": "https://i.ytimg.com/vi/JwsvpruQI78/mqdefault.jpg",
-     "duration": 246,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 26,
      "videoId": "30FWLYB3IeM",
      "title": "Clair de lune - Claude Debussy (Piano solo)",
      "artist": "Viktor Erik Emanuel",
@@ -626,7 +615,29 @@
      ]
     },
     {
+     "rank": 26,
+     "videoId": "U7NmQWXQaso",
+     "title": "100번 연습한 라흐마니노프, 처음부터 끝까지｜전주곡 Op.23 No.5 악보와 함께",
+     "artist": "또모TOWMOO",
+     "thumbnail": "https://i.ytimg.com/vi/U7NmQWXQaso/mqdefault.jpg",
+     "duration": 511,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 27,
+     "videoId": "JwsvpruQI78",
+     "title": "Yunchan Lim: Unconventional Mozart Beyond the Mold | Highlights Sonata No. 7 & Turkish March",
+     "artist": "Salon de muse살롱드뮤즈",
+     "thumbnail": "https://i.ytimg.com/vi/JwsvpruQI78/mqdefault.jpg",
+     "duration": 246,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 28,
      "videoId": "BefguN2YBh8",
      "title": "Beethoven: Moonlight Sonata (Full) 🌙 Piano Sonata No. 14 · Famous Classical Piano",
      "artist": "Everyday Classics",
@@ -637,7 +648,18 @@
      ]
     },
     {
-     "rank": 28,
+     "rank": 29,
+     "videoId": "1flOgGsDgC4",
+     "title": "Vivaldi – Winter ❄️ | The Four Seasons | Classical Music & Timeless Winter Paintings",
+     "artist": "Serkmusic",
+     "thumbnail": "https://i.ytimg.com/vi/1flOgGsDgC4/mqdefault.jpg",
+     "duration": 1107,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 30,
      "videoId": "ashOqNkbuc0",
      "title": "If Haydn & Mozart Bore You, You're Not Alone",
      "artist": "The Amateur",
@@ -646,31 +668,9 @@
      "genres": [
       "클래식"
      ]
-    },
-    {
-     "rank": 29,
-     "videoId": "4zjAfOFzKIQ",
-     "title": "Rachmaninoff - Moments musicaux No. 3",
-     "artist": "Traum Piano",
-     "thumbnail": "https://i.ytimg.com/vi/4zjAfOFzKIQ/mqdefault.jpg",
-     "duration": 408,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 30,
-     "videoId": "4iAJ6JpDMhU",
-     "title": "Sam Paganini - Wild (JAM102)",
-     "artist": "Sam Paganini",
-     "thumbnail": "https://i.ytimg.com/vi/4iAJ6JpDMhU/mqdefault.jpg",
-     "duration": 422,
-     "genres": [
-      "클래식"
-     ]
     }
    ],
-   "refreshed": "2026-12-24"
+   "refreshed": "2026-12-25"
   },
   {
    "id": "oldies",
