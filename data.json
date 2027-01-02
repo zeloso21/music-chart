@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:52+09:00",
+ "updated": "2027-01-02T10:56+09:00",
  "charts": [
   {
    "id": "kr",
@@ -50,17 +50,6 @@
     },
     {
      "rank": 5,
-     "videoId": "H42iGjz3W4Y",
-     "title": "Trying to say goodbye",
-     "artist": "Jeon Sang Keun",
-     "thumbnail": "https://i.ytimg.com/vi/H42iGjz3W4Y/mqdefault.jpg",
-     "duration": 253,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 6,
      "videoId": "43dmcilCV_Y",
      "title": "Let's Part When It Snows",
      "artist": "DOKO",
@@ -72,30 +61,7 @@
      ]
     },
     {
-     "rank": 7,
-     "videoId": "9JDNRo4SbFg",
-     "title": "Farewall For Myself",
-     "artist": "MINAMI",
-     "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/mqdefault.jpg",
-     "duration": 260,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 8,
-     "videoId": "CWfwe_RGO74",
-     "title": "11:59",
-     "artist": "PATEKO",
-     "thumbnail": "https://i.ytimg.com/vi/CWfwe_RGO74/mqdefault.jpg",
-     "duration": 204,
-     "genres": [
-      "팝",
-      "R&B·소울"
-     ]
-    },
-    {
-     "rank": 9,
+     "rank": 6,
      "videoId": "p2SSl_SPt1I",
      "title": "Hide Me",
      "artist": "Kim Gyeol",
@@ -104,7 +70,18 @@
      "genres": []
     },
     {
-     "rank": 10,
+     "rank": 7,
+     "videoId": "H42iGjz3W4Y",
+     "title": "Trying to say goodbye",
+     "artist": "Jeon Sang Keun",
+     "thumbnail": "https://i.ytimg.com/vi/H42iGjz3W4Y/mqdefault.jpg",
+     "duration": 253,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 8,
      "videoId": "KT0v2z7TfuE",
      "title": "Sisikolkol",
      "artist": "PATEKO",
@@ -116,7 +93,39 @@
      ]
     },
     {
+     "rank": 9,
+     "videoId": "CWfwe_RGO74",
+     "title": "11:59",
+     "artist": "PATEKO",
+     "thumbnail": "https://i.ytimg.com/vi/CWfwe_RGO74/mqdefault.jpg",
+     "duration": 204,
+     "genres": [
+      "팝",
+      "R&B·소울"
+     ]
+    },
+    {
+     "rank": 10,
+     "videoId": "9JDNRo4SbFg",
+     "title": "Farewall For Myself",
+     "artist": "MINAMI",
+     "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/mqdefault.jpg",
+     "duration": 260,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
      "rank": 11,
+     "videoId": "VWxh-gedlG0",
+     "title": "Firework",
+     "artist": "N.Flying",
+     "thumbnail": "https://i.ytimg.com/vi/VWxh-gedlG0/mqdefault.jpg",
+     "duration": 233,
+     "genres": []
+    },
+    {
+     "rank": 12,
      "videoId": "E3TmGUOaRbY",
      "title": "Being Forgotten",
      "artist": "Young Zoo",
@@ -127,32 +136,23 @@
      ]
     },
     {
-     "rank": 12,
-     "videoId": "VWxh-gedlG0",
-     "title": "Firework",
-     "artist": "N.Flying",
-     "thumbnail": "https://i.ytimg.com/vi/VWxh-gedlG0/mqdefault.jpg",
-     "duration": 233,
-     "genres": []
-    },
-    {
      "rank": 13,
-     "videoId": "Ins4TkjnjHo",
-     "title": "최유리, 진영 - 생각을 멈추다 보면 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
-     "artist": "최유리 Choi Yu Ree",
-     "thumbnail": "https://i.ytimg.com/vi/Ins4TkjnjHo/mqdefault.jpg",
-     "duration": 220,
+     "videoId": "Ss7WqtKc2F4",
+     "title": "Tears Fall",
+     "artist": "MINHUI",
+     "thumbnail": "https://i.ytimg.com/vi/Ss7WqtKc2F4/mqdefault.jpg",
+     "duration": 250,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 14,
-     "videoId": "Ss7WqtKc2F4",
-     "title": "Tears Fall",
-     "artist": "MINHUI",
-     "thumbnail": "https://i.ytimg.com/vi/Ss7WqtKc2F4/mqdefault.jpg",
-     "duration": 250,
+     "videoId": "BACYGuQjvNQ",
+     "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
+     "artist": "ILLIT",
+     "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/mqdefault.jpg",
+     "duration": 199,
      "genres": [
       "팝"
      ]
@@ -170,28 +170,17 @@
     },
     {
      "rank": 16,
-     "videoId": "BACYGuQjvNQ",
-     "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
-     "artist": "ILLIT",
-     "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/mqdefault.jpg",
-     "duration": 199,
+     "videoId": "Ins4TkjnjHo",
+     "title": "최유리, 진영 - 생각을 멈추다 보면 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
+     "artist": "최유리 Choi Yu Ree",
+     "thumbnail": "https://i.ytimg.com/vi/Ins4TkjnjHo/mqdefault.jpg",
+     "duration": 220,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 17,
-     "videoId": "cCpBqHKPh-E",
-     "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
-     "artist": "AnythingBecomeMoe",
-     "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/mqdefault.jpg",
-     "duration": 214,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 18,
      "videoId": "jI26W6LdGWs",
      "title": "Stay By My Side",
      "artist": "JI JIN SEOK",
@@ -202,23 +191,34 @@
      ]
     },
     {
+     "rank": 18,
+     "videoId": "cCpBqHKPh-E",
+     "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+     "artist": "AnythingBecomeMoe",
+     "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/mqdefault.jpg",
+     "duration": 214,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
      "rank": 19,
-     "videoId": "mSPIP5DAUzw",
-     "title": "Winter",
-     "artist": "엠씨더맥스(M.C THE MAX)",
-     "thumbnail": "https://i.ytimg.com/vi/mSPIP5DAUzw/mqdefault.jpg",
-     "duration": 241,
+     "videoId": "IsFDQLMCXOc",
+     "title": "What Was Surely Love",
+     "artist": "유이설",
+     "thumbnail": "https://i.ytimg.com/vi/IsFDQLMCXOc/mqdefault.jpg",
+     "duration": 239,
      "genres": [
       "팝"
      ]
     },
     {
      "rank": 20,
-     "videoId": "IsFDQLMCXOc",
-     "title": "What Was Surely Love",
-     "artist": "유이설",
-     "thumbnail": "https://i.ytimg.com/vi/IsFDQLMCXOc/mqdefault.jpg",
-     "duration": 239,
+     "videoId": "mSPIP5DAUzw",
+     "title": "Winter",
+     "artist": "엠씨더맥스(M.C THE MAX)",
+     "thumbnail": "https://i.ytimg.com/vi/mSPIP5DAUzw/mqdefault.jpg",
+     "duration": 241,
      "genres": [
       "팝"
      ]
@@ -236,6 +236,15 @@
     },
     {
      "rank": 22,
+     "videoId": "31qpbscfNLw",
+     "title": "I learned about love",
+     "artist": "yoon jinwoo",
+     "thumbnail": "https://i.ytimg.com/vi/31qpbscfNLw/mqdefault.jpg",
+     "duration": 211,
+     "genres": []
+    },
+    {
+     "rank": 23,
      "videoId": "s3Ht5X4EQIA",
      "title": "Beyond",
      "artist": "So Soo Bin",
@@ -244,7 +253,7 @@
      "genres": []
     },
     {
-     "rank": 23,
+     "rank": 24,
      "videoId": "4nwGJAzDtMQ",
      "title": "ATM",
      "artist": "DIVE",
@@ -257,18 +266,29 @@
      ]
     },
     {
-     "rank": 24,
-     "videoId": "f57u0TtDYgY",
-     "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
-     "artist": "KYOE",
-     "thumbnail": "https://i.ytimg.com/vi/f57u0TtDYgY/mqdefault.jpg",
-     "duration": 261,
+     "rank": 25,
+     "videoId": "t3ob_lqe0-c",
+     "title": "[MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)",
+     "artist": "1theK (원더케이)",
+     "thumbnail": "https://i.ytimg.com/vi/t3ob_lqe0-c/mqdefault.jpg",
+     "duration": 332,
      "genres": [
       "팝"
      ]
     },
     {
-     "rank": 25,
+     "rank": 26,
+     "videoId": "TLZjTwzmBIE",
+     "title": "사계비행 四季飛行 (Everflight)",
+     "artist": "MAKTUB",
+     "thumbnail": "https://i.ytimg.com/vi/TLZjTwzmBIE/mqdefault.jpg",
+     "duration": 231,
+     "genres": [
+      "팝"
+     ]
+    },
+    {
+     "rank": 27,
      "videoId": "mFsYnFas6fI",
      "title": "SUN KISS (Holiday Ver.)",
      "artist": "TUIDE (튜이드)",
@@ -279,7 +299,7 @@
      ]
     },
     {
-     "rank": 26,
+     "rank": 28,
      "videoId": "c0nu2cBYR8o",
      "title": "Number Five",
      "artist": "YANGHONGWON",
@@ -292,7 +312,7 @@
      ]
     },
     {
-     "rank": 27,
+     "rank": 29,
      "videoId": "asfq1THOlas",
      "title": "Lost",
      "artist": "Naul",
@@ -301,34 +321,12 @@
      "genres": []
     },
     {
-     "rank": 28,
-     "videoId": "t3ob_lqe0-c",
-     "title": "[MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)",
-     "artist": "1theK (원더케이)",
-     "thumbnail": "https://i.ytimg.com/vi/t3ob_lqe0-c/mqdefault.jpg",
-     "duration": 332,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
-     "rank": 29,
-     "videoId": "o6SCHf-xxmE",
-     "title": "JOY 조이 '환상'(박지윤) Cover Video",
-     "artist": "Red Velvet",
-     "thumbnail": "https://i.ytimg.com/vi/o6SCHf-xxmE/mqdefault.jpg",
-     "duration": 246,
-     "genres": [
-      "팝"
-     ]
-    },
-    {
      "rank": 30,
-     "videoId": "GloRdus61bw",
-     "title": "A Beautiful Farewell",
-     "artist": "slowly",
-     "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/mqdefault.jpg",
-     "duration": 246,
+     "videoId": "f57u0TtDYgY",
+     "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
+     "artist": "KYOE",
+     "thumbnail": "https://i.ytimg.com/vi/f57u0TtDYgY/mqdefault.jpg",
+     "duration": 261,
      "genres": [
       "팝"
      ]
@@ -386,22 +384,22 @@
     },
     {
      "rank": 5,
-     "videoId": "HoMGNahSoAM",
-     "title": "Mozart's Lacrimosa (Arr.) — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
-     "artist": "Adagio Europa | Classical Voices",
-     "thumbnail": "https://i.ytimg.com/vi/HoMGNahSoAM/mqdefault.jpg",
-     "duration": 1035,
+     "videoId": "25XZNmLG0F4",
+     "title": "Erdem Pancarcı – Seba Yarê | Live at Beethoven-Haus, Bonn",
+     "artist": "Erdem Pancarcı",
+     "thumbnail": "https://i.ytimg.com/vi/25XZNmLG0F4/mqdefault.jpg",
+     "duration": 309,
      "genres": [
       "클래식"
      ]
     },
     {
      "rank": 6,
-     "videoId": "25XZNmLG0F4",
-     "title": "Erdem Pancarcı – Seba Yarê | Live at Beethoven-Haus, Bonn",
-     "artist": "Erdem Pancarcı",
-     "thumbnail": "https://i.ytimg.com/vi/25XZNmLG0F4/mqdefault.jpg",
-     "duration": 309,
+     "videoId": "HoMGNahSoAM",
+     "title": "Mozart's Lacrimosa (Arr.) — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
+     "artist": "Adagio Europa | Classical Voices",
+     "thumbnail": "https://i.ytimg.com/vi/HoMGNahSoAM/mqdefault.jpg",
+     "duration": 1035,
      "genres": [
       "클래식"
      ]
@@ -441,28 +439,17 @@
     },
     {
      "rank": 10,
-     "videoId": "IEWEe-kknIg",
-     "title": "Mozart: Piano Sonata No. 3 in B-flat major, K. 281 - I. Allegro | モーツァルト「ソナタ第3番 変ロ長調」KV 281 第1楽章",
-     "artist": "Megumi Tanno Official Channel〔毎週金曜17時更新〕",
-     "thumbnail": "https://i.ytimg.com/vi/IEWEe-kknIg/mqdefault.jpg",
-     "duration": 613,
+     "videoId": "-q9Wy4FtzKo",
+     "title": "Mozart on Mozart´s original piano: 12 variations on „Ah, vous dirai-je, Maman“ KV 265",
+     "artist": "Stiftung Fortepiano",
+     "thumbnail": "https://i.ytimg.com/vi/-q9Wy4FtzKo/mqdefault.jpg",
+     "duration": 846,
      "genres": [
       "클래식"
      ]
     },
     {
      "rank": 11,
-     "videoId": "YrJZ4CWAuds",
-     "title": "Handel's Lascia ch'io pianga — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
-     "artist": "Adagio Europa | Classical Voices",
-     "thumbnail": "https://i.ytimg.com/vi/YrJZ4CWAuds/mqdefault.jpg",
-     "duration": 937,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 12,
      "videoId": "sUFsHZ9Dm3I",
      "title": "Liszt: Hungarian Rhapsody No. 2",
      "artist": "Kassia",
@@ -473,7 +460,29 @@
      ]
     },
     {
+     "rank": 12,
+     "videoId": "IEWEe-kknIg",
+     "title": "Mozart: Piano Sonata No. 3 in B-flat major, K. 281 - I. Allegro | モーツァルト「ソナタ第3番 変ロ長調」KV 281 第1楽章",
+     "artist": "Megumi Tanno Official Channel〔毎週金曜17時更新〕",
+     "thumbnail": "https://i.ytimg.com/vi/IEWEe-kknIg/mqdefault.jpg",
+     "duration": 613,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
      "rank": 13,
+     "videoId": "YrJZ4CWAuds",
+     "title": "Handel's Lascia ch'io pianga — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
+     "artist": "Adagio Europa | Classical Voices",
+     "thumbnail": "https://i.ytimg.com/vi/YrJZ4CWAuds/mqdefault.jpg",
+     "duration": 937,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 14,
      "videoId": "akr_HrqOPtQ",
      "title": "Tchaikovsky: Swan Lake Suite | Waltz",
      "artist": "The Young Artists Orchestra of Las Vegas",
@@ -484,23 +493,12 @@
      ]
     },
     {
-     "rank": 14,
+     "rank": 15,
      "videoId": "EzVGvk3QCOI",
      "title": "Erdem Pancarcı – Melahat Vakti | Live at Beethoven-Haus, Bonn",
      "artist": "Erdem Pancarcı",
      "thumbnail": "https://i.ytimg.com/vi/EzVGvk3QCOI/mqdefault.jpg",
      "duration": 312,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 15,
-     "videoId": "5CV4yklgRDQ",
-     "title": "Paganini: o violinista que vendeu a alma ao diabo?",
-     "artist": "Melodia Classics",
-     "thumbnail": "https://i.ytimg.com/vi/5CV4yklgRDQ/mqdefault.jpg",
-     "duration": 1165,
      "genres": [
       "클래식"
      ]
@@ -518,17 +516,6 @@
     },
     {
      "rank": 17,
-     "videoId": "4qyfhHnHdzU",
-     "title": "Tchaikovsky - Violin Concerto (Mvmnt. 1 Excerpt) | Bernstein - Boris Belkin - New York Philharmonic",
-     "artist": "Leonard Bernstein",
-     "thumbnail": "https://i.ytimg.com/vi/4qyfhHnHdzU/mqdefault.jpg",
-     "duration": 377,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 18,
      "videoId": "8hVQJgUC914",
      "title": "How a 20-Year-Old Brought Bach Back From the Dead",
      "artist": "De Carli",
@@ -539,7 +526,7 @@
      ]
     },
     {
-     "rank": 19,
+     "rank": 18,
      "videoId": "2YFpfc9nkWw",
      "title": "Beethoven: Moonlight Sonata, 3rd Mvt. (Presto agitato) | Dominic Cheli, piano",
      "artist": "tonebase Piano",
@@ -550,7 +537,7 @@
      ]
     },
     {
-     "rank": 20,
+     "rank": 19,
      "videoId": "zpcm-4eaGeI",
      "title": "Rachmaninoff's Vocalise (Arr.) — Sung by 4 Heavenly Voices 🕯️ Male Sopranist · Soprano",
      "artist": "Adagio Europa | Classical Voices",
@@ -561,7 +548,7 @@
      ]
     },
     {
-     "rank": 21,
+     "rank": 20,
      "videoId": "hBa6Ja5oL8c",
      "title": "선과 악을 아우르는 위대한 환희, 베토벤 교향곡 9번, 합창",
      "artist": "음악과 오디오 이야기_음오이",
@@ -572,7 +559,7 @@
      ]
     },
     {
-     "rank": 22,
+     "rank": 21,
      "videoId": "x7uiQhkw0Y4",
      "title": "임윤찬 함부르크 엘프필하모니 데뷔 평론 / 모차르트 소나타 2차 사이클 / '터키 행진곡'의 기적",
      "artist": "크레이지 클래식 김기자",
@@ -583,18 +570,7 @@
      ]
     },
     {
-     "rank": 23,
-     "videoId": "JwsvpruQI78",
-     "title": "Yunchan Lim: Unconventional Mozart Beyond the Mold | Highlights Sonata No. 7 & Turkish March",
-     "artist": "Salon de muse살롱드뮤즈",
-     "thumbnail": "https://i.ytimg.com/vi/JwsvpruQI78/mqdefault.jpg",
-     "duration": 246,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 24,
+     "rank": 22,
      "videoId": "BefguN2YBh8",
      "title": "Beethoven: Moonlight Sonata (Full) 🌙 Piano Sonata No. 14 · Famous Classical Piano",
      "artist": "Everyday Classics",
@@ -605,18 +581,7 @@
      ]
     },
     {
-     "rank": 25,
-     "videoId": "Ow9QfN1Vifw",
-     "title": "Chopin - First Ballade | Animated Score",
-     "artist": "Nightscore",
-     "thumbnail": "https://i.ytimg.com/vi/Ow9QfN1Vifw/mqdefault.jpg",
-     "duration": 551,
-     "genres": [
-      "클래식"
-     ]
-    },
-    {
-     "rank": 26,
+     "rank": 23,
      "videoId": "l_UcSU_uq-c",
      "title": "BACH's Most Exciting Organ Piece LIVE! – Sinfonia BWV 29",
      "artist": "Adam Nagel, Klavier, Orgel",
@@ -627,18 +592,18 @@
      ]
     },
     {
-     "rank": 27,
-     "videoId": "4zjAfOFzKIQ",
-     "title": "Rachmaninoff - Moments musicaux No. 3",
-     "artist": "Traum Piano",
-     "thumbnail": "https://i.ytimg.com/vi/4zjAfOFzKIQ/mqdefault.jpg",
-     "duration": 408,
+     "rank": 24,
+     "videoId": "Ow9QfN1Vifw",
+     "title": "Chopin - First Ballade | Animated Score",
+     "artist": "Nightscore",
+     "thumbnail": "https://i.ytimg.com/vi/Ow9QfN1Vifw/mqdefault.jpg",
+     "duration": 551,
      "genres": [
       "클래식"
      ]
     },
     {
-     "rank": 28,
+     "rank": 25,
      "videoId": "39MFSctYumA",
      "title": "Tchaikovsky: The Nutcracker: Act II: 14a. Pas de deux",
      "artist": "Deutsche Grammophon - DG",
@@ -649,7 +614,18 @@
      ]
     },
     {
-     "rank": 29,
+     "rank": 26,
+     "videoId": "4zjAfOFzKIQ",
+     "title": "Rachmaninoff - Moments musicaux No. 3",
+     "artist": "Traum Piano",
+     "thumbnail": "https://i.ytimg.com/vi/4zjAfOFzKIQ/mqdefault.jpg",
+     "duration": 408,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 27,
      "videoId": "6y2RQ_EOrvc",
      "title": "Agitata da due venti - Sung by a Tenor - Vivaldi",
      "artist": "ArtisticVoice",
@@ -660,7 +636,7 @@
      ]
     },
     {
-     "rank": 30,
+     "rank": 28,
      "videoId": "ashOqNkbuc0",
      "title": "If Haydn & Mozart Bore You, You're Not Alone",
      "artist": "The Amateur",
@@ -669,9 +645,31 @@
      "genres": [
       "클래식"
      ]
+    },
+    {
+     "rank": 29,
+     "videoId": "Vl8xIvhWhJs",
+     "title": "Beethoven Tempest Sonate II & III mov.",
+     "artist": "Patrícia Lopez Vallejo",
+     "thumbnail": "https://i.ytimg.com/vi/Vl8xIvhWhJs/mqdefault.jpg",
+     "duration": 868,
+     "genres": [
+      "클래식"
+     ]
+    },
+    {
+     "rank": 30,
+     "videoId": "BHqIzoCCDZ4",
+     "title": "Monteverdi Choir, Christophe Rousset - Handel: Messiah: \"For unto us a Child is born\" (Chorus)",
+     "artist": "Deutsche Grammophon - DG",
+     "thumbnail": "https://i.ytimg.com/vi/BHqIzoCCDZ4/mqdefault.jpg",
+     "duration": 252,
+     "genres": [
+      "클래식"
+     ]
     }
    ],
-   "refreshed": "2027-01-01"
+   "refreshed": "2027-01-02"
   },
   {
    "id": "oldies",
